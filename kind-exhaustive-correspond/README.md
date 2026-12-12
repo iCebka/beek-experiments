@@ -52,8 +52,18 @@ The historical archives are installed under `results/`, while the four
 reference reproductions are restored under the corresponding directories
 in `failure_cases/`.
 
-Existing output directories are not overwritten. Restore the reference
-reproductions before starting new campaigns.
+Existing output directories are not overwritten. The installer skips an
+archive when all its destination entries already exist, even if they
+are empty; this does not verify that the evidence has been restored.
+Move conflicting output directories aside before restoring the reference
+reproductions, and restore them before starting new campaigns.
+
+The Kind group restores all six historical families and both reference
+reproduction archives. For a smaller selection, copy the installer,
+`artifacts-manifest.tsv`, `SHA256SUMS` and `artifacts-base-url.txt` into a
+separate workspace (keeping the installer under `scripts/`) and retain
+only the desired rows in the copied manifest. Keep the original manifest
+and checksums unchanged.
 
 Allow sufficient disk space for both the downloaded archives and the
 extracted data. New executions do not require the historical archives.
@@ -84,8 +94,9 @@ Run from `kind-exhaustive-correspond/` on Linux amd64 (Development was done usin
 | kubectl | v1.24.17 |
 | Metrics Server | v0.6.2 |
 | Python | Python 3 |
+| `bc` | Required by the logging scripts |
 
-Docker must be accessible without `sudo`. The Kind manifest pins the node image, and Metrics Server is installed in Step 2. No Beek or Z3 installation is required.
+Docker must be accessible without `sudo`. The Kind manifest pins the node image, and Metrics Server is installed in Step 2. No Beek or Z3 installation is required. On Fedora, install `bc` with `sudo dnf install bc` if `command -v bc` fails.
 
 ### Step 1. Prepare the environment
 
@@ -116,6 +127,22 @@ kubectl get deployment,hpa,replicasets,pods -n default
 
 Apply the TLS patch once on the new cluster; it disables kubelet certificate verification for this test setup. Proceed when all four nodes are Ready, metrics are available and `default` has no application resources.
 
+The original logging subsystem calls `/rm_scheduler_log.sh` inside the
+`kind-control-plane` container through `new-logging/bin/clear_scheduler_log.sh`.
+Prepare the bundled helper on the dedicated cluster if it is not already
+installed:
+
+```bash
+if ! docker exec kind-control-plane test -x /rm_scheduler_log.sh; then
+    test -f new-logging/bin/rm_scheduler_log.sh &&
+        docker cp new-logging/bin/rm_scheduler_log.sh kind-control-plane:/rm_scheduler_log.sh &&
+        docker exec kind-control-plane chmod +x /rm_scheduler_log.sh
+fi
+docker exec kind-control-plane test -x /rm_scheduler_log.sh
+```
+
+The final check must succeed. Repeat this setup after recreating the cluster.
+
 The experiment manifests specify `icebka/beek-cpu-workload:0.1.0` with `imagePullPolicy: IfNotPresent`. The runner applies the Deployment, and Kubernetes pulls the image if it is not already available on the worker. No manual image loading into Kind is required when the registry image is available.
 
 The workload source is provided in [`beek-cpu-workload/`](beek-cpu-workload/). To build it locally (optional):
@@ -144,7 +171,29 @@ python3 failure_cases/C3_B6/sweep_c3_b.py \
     --cases h2z2,h1z6 --campaign-id repeat-b6
 ```
 
-The observation window is 200 seconds after the CPU boost or early HPA scale-up. C3 waits for three stable HPA samples at 95–100%; B variants use 85–98% and record `early_hpa_scale` if growth occurs before boosting.
+The observation window is 200 seconds after the CPU boost or, where admitted, early HPA scale-up. C3 waits for three stable HPA samples at 95–100% and aborts if the HPA scales before the CPU boost. B variants use 85–98% and record `early_hpa_scale` if growth occurs before boosting.
+
+If C3 aborts during warmup, retain and inspect its ledger, snapshots and
+HPA events before cleaning up. On the dedicated `kind` cluster only,
+remove the experimental workloads and wait for their Pods to terminate:
+
+```bash
+kubectl --context kind-kind -n default delete hpa --all --ignore-not-found
+kubectl --context kind-kind -n default delete deployment --all --ignore-not-found
+kubectl --context kind-kind -n default get deployment,hpa,replicasets,pods
+```
+
+Wait until the application resources are gone, verify that the workers
+are Ready and uncordoned, and resume with the same campaign ID and
+runner settings:
+
+```bash
+python3 failure_cases/C3_pure/sweep_c3_pure.py \
+    --resume --campaign-id repeat-c3
+```
+
+Do not count the aborted attempt as a completed protocol run or change
+the warmup conditions to force completion.
 
 ### Step 4. Run the full sweep
 
@@ -177,7 +226,7 @@ A campaign contains `campaign.json` and `runs.jsonl` in `<family>/campaigns/<id>
 | `orchestrator-run.json` | Completion status and snapshot provenance. |
 | `*-get*.log.*`, `*-top*.log.csv`, `*-describe*.log.txt`, scheduler/kubelet logs | Monitoring and diagnostic evidence. |
 
-The collectors sample independently, approximately once per second. The analyzer checks the prepared state, the HPA/Deployment scale-up and the identity of the additional Pod. A completed runner is not necessarily a successful scheduling outcome.
+The collectors sample independently, approximately once per second. The original logging scripts are retained as used in the experiments. If collection takes longer than the nominal sampling interval, some scripts may report `sleep` errors; inspect the timestamps and missing samples rather than assuming a uniform interval. The analyzer checks the prepared state, the HPA/Deployment scale-up and the identity of the additional Pod. A completed runner is not necessarily a successful scheduling outcome.
 
 | Observed class | Endpoint criterion |
 | --- | --- |

@@ -89,6 +89,13 @@ cat single-result-new/C3/h1z1/counterexample.txt
 
 Expected: `S` (no feasible node). Repeat `--case` and `--pair H Z` to select several cases and assignments. `--mode smoke` selects three representative assignments per case (18 total).
 
+Selective invocations into the same output directory retain the existing
+per-assignment archives, but regenerate `summary.csv` and `matrices.txt`
+for the current selection only. `--resume` also applies to the selected
+assignments; it does not merge the aggregate reports. Use distinct output
+directories for separate selections or include all required assignments
+in a single invocation when a combined summary is needed.
+
 ### Step 4. Run the exhaustive sweep
 
 ```bash

@@ -62,7 +62,7 @@ while IFS=$'\t' read -r group asset destination members; do
     done
 
     if (( installed == ${#entries[@]} )); then
-        echo "Already installed; not overwriting."
+        echo "Existing destination, skipped; not verifying or overwriting."
         continue
     elif (( installed > 0 )); then
         echo "Partial destination exists: $destination" >&2
