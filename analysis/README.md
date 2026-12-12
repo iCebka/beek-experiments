@@ -57,3 +57,11 @@ intermediate CSVs from the raw archives.
 The analysis is descriptive. Comparisons between CEGIS treatments use
 all within-case pairs rather than pairing runs by round number. The
 online update strategies are separate experimental samples.
+
+## Manuscript tables and figure data
+
+See [manuscript/README.md](manuscript/README.md) for scripts that generate the
+nine numbered tables, the numerical data underlying the five result figures,
+and the first-round search maps of Appendix A directly from the retained
+historical evidence. These are supplementary presentation-level exports and
+require no new experimental executions or release downloads.
