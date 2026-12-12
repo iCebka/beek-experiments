@@ -1,0 +1,5 @@
+family,h,z,campaign_id,repetition,run_id,native,yaml,kind,status,notes
+C3_B6,1,6,repeat-b6,1,20261208T004550Z,PASS,PASS,PASS,MATCH,
+C3_B6,2,2,repeat-b6,1,20261208T004041Z,B,B,B,MATCH,
+C3_pure,1,1,repeat-c3,1,20261208T003015Z,S,S,S,MATCH,
+C3_pure,2,2,repeat-c3,1,20261208T003535Z,PASS,PASS,PASS,MATCH,

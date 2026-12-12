@@ -1,0 +1,405 @@
+Kind snapshot observations
+Worker order: kind-worker, kind-worker2, kind-worker3.
+Endpoint observations, not formal intent verdicts.
+
+C3_B2 / 20261115T030922Z-e77260: 36/36 completed
+  Source: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/campaigns/20261115T030922Z-e77260
+  Runner environment: {'METRICS_TIMEOUT_SECONDS': '240', 'OBSERVE_SECONDS': '200', 'PLACEMENT_POLICY': 'zone-symmetric', 'READY_TIMEOUT_SECONDS': '240'}
+  Schedulability: {'no_violation_at_endpoint': 35, 'violation_observed': 1}
+  Balance: {'no_violation_at_endpoint': 5, 'not_exercised_full_placement': 1, 'violation_observed': 30}
+
+C3_B2/h1z1 repetition 1 (20261115T030923Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h1z1/final-snapshots/20261115T030923Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=5, unassigned=1, placement=(2, 1, 2), skew=1
+  Schedulability: violation_observed
+  Balance: not_exercised_full_placement
+  New Pod: h1-app-774687f79b-pwtjp | Pending | unassigned | PodScheduled=False (Unschedulable)
+  2026-11-15T03:11:00.257018Z FailedScheduling h1-app-774687f79b-pwtjp: 0/4 nodes are available: 1 node(s) didn't match pod topology spread constraints (missing required label), 1 node(s) had untolerated taint {node-role.kubernetes.io/master: }, 3 node(s) didn't match pod topology spread constraints. preemption: 0/4 nodes are available: 1 Preemption is not helpful for scheduling, 3 No preemption victims found for incoming pod.
+  2026-11-15T03:11:00Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h1z2 repetition 1 (20261115T031425Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h1z2/final-snapshots/20261115T031425Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 2, 2), skew=0
+  Schedulability: no_violation_at_endpoint
+  Balance: no_violation_at_endpoint
+  New Pod: h1-app-7cf5b94b49-cf6ps | Running | kind-worker2 | PodScheduled=True ()
+  2026-11-15T03:16:17.642748Z Scheduled h1-app-7cf5b94b49-cf6ps: Successfully assigned default/h1-app-7cf5b94b49-cf6ps to kind-worker2
+  2026-11-15T03:16:17Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h1z3 repetition 1 (20261115T031942Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h1z3/final-snapshots/20261115T031942Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 2, 2), skew=0
+  Schedulability: no_violation_at_endpoint
+  Balance: no_violation_at_endpoint
+  New Pod: h1-app-76967f5678-79dkt | Running | kind-worker2 | PodScheduled=True ()
+  2026-11-15T03:21:50.036084Z Scheduled h1-app-76967f5678-79dkt: Successfully assigned default/h1-app-76967f5678-79dkt to kind-worker2
+  2026-11-15T03:21:50Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h1z4 repetition 1 (20261115T032459Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h1z4/final-snapshots/20261115T032459Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 2, 2), skew=0
+  Schedulability: no_violation_at_endpoint
+  Balance: no_violation_at_endpoint
+  New Pod: h1-app-65669b7fb7-9bhgr | Running | kind-worker2 | PodScheduled=True ()
+  2026-11-15T03:26:52.413984Z Scheduled h1-app-65669b7fb7-9bhgr: Successfully assigned default/h1-app-65669b7fb7-9bhgr to kind-worker2
+  2026-11-15T03:26:52Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h1z5 repetition 1 (20261115T033017Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h1z5/final-snapshots/20261115T033017Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 2, 2), skew=0
+  Schedulability: no_violation_at_endpoint
+  Balance: no_violation_at_endpoint
+  New Pod: h1-app-99975cb84-cz6m2 | Running | kind-worker2 | PodScheduled=True ()
+  2026-11-15T03:32:24.798856Z Scheduled h1-app-99975cb84-cz6m2: Successfully assigned default/h1-app-99975cb84-cz6m2 to kind-worker2
+  2026-11-15T03:32:24Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h1z6 repetition 1 (20261115T033534Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h1z6/final-snapshots/20261115T033534Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 2, 2), skew=0
+  Schedulability: no_violation_at_endpoint
+  Balance: no_violation_at_endpoint
+  New Pod: h1-app-6556765445-wdqz6 | Running | kind-worker2 | PodScheduled=True ()
+  2026-11-15T03:36:57.197885Z Scheduled h1-app-6556765445-wdqz6: Successfully assigned default/h1-app-6556765445-wdqz6 to kind-worker2
+  2026-11-15T03:36:57Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h2z1 repetition 1 (20261115T034022Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h2z1/final-snapshots/20261115T034022Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-6cd787db67-p2kh7 | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T03:42:14.658492Z Scheduled h1-app-6cd787db67-p2kh7: Successfully assigned default/h1-app-6cd787db67-p2kh7 to kind-worker3
+  2026-11-15T03:42:14Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h2z2 repetition 1 (20261115T034539Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h2z2/final-snapshots/20261115T034539Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-85786d6db-b856s | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T03:47:32.051274Z Scheduled h1-app-85786d6db-b856s: Successfully assigned default/h1-app-85786d6db-b856s to kind-worker3
+  2026-11-15T03:47:32Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h2z3 repetition 1 (20261115T035057Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h2z3/final-snapshots/20261115T035057Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-74b7c84749-k7s5p | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T03:52:34.482802Z Scheduled h1-app-74b7c84749-k7s5p: Successfully assigned default/h1-app-74b7c84749-k7s5p to kind-worker3
+  2026-11-15T03:52:34Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h2z4 repetition 1 (20261115T035600Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h2z4/final-snapshots/20261115T035600Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-79df46b8dd-vgp4d | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T03:57:52.402432Z Scheduled h1-app-79df46b8dd-vgp4d: Successfully assigned default/h1-app-79df46b8dd-vgp4d to kind-worker3
+  2026-11-15T03:57:52Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h2z5 repetition 1 (20261115T040101Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h2z5/final-snapshots/20261115T040101Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-7cb68fff59-5p8sd | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T04:03:09.758318Z Scheduled h1-app-7cb68fff59-5p8sd: Successfully assigned default/h1-app-7cb68fff59-5p8sd to kind-worker3
+  2026-11-15T04:03:09Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h2z6 repetition 1 (20261115T040619Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h2z6/final-snapshots/20261115T040619Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-657ff774b-9pnqk | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T04:07:57.139036Z Scheduled h1-app-657ff774b-9pnqk: Successfully assigned default/h1-app-657ff774b-9pnqk to kind-worker3
+  2026-11-15T04:07:57Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h3z1 repetition 1 (20261115T041122Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h3z1/final-snapshots/20261115T041122Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-6cdd69cd6b-82zbz | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T04:12:59.527075Z Scheduled h1-app-6cdd69cd6b-82zbz: Successfully assigned default/h1-app-6cdd69cd6b-82zbz to kind-worker3
+  2026-11-15T04:12:59Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h3z2 repetition 1 (20261115T041624Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h3z2/final-snapshots/20261115T041624Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-98b7d4d9f-sdbdf | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T04:18:16.925362Z Scheduled h1-app-98b7d4d9f-sdbdf: Successfully assigned default/h1-app-98b7d4d9f-sdbdf to kind-worker3
+  2026-11-15T04:18:16Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h3z3 repetition 1 (20261115T042141Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h3z3/final-snapshots/20261115T042141Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-74cc48c448-cv7dc | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T04:23:19.381501Z Scheduled h1-app-74cc48c448-cv7dc: Successfully assigned default/h1-app-74cc48c448-cv7dc to kind-worker3
+  2026-11-15T04:23:19Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h3z4 repetition 1 (20261115T042644Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h3z4/final-snapshots/20261115T042644Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-f9d8bc5d5-gpn6r | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T04:28:36.768417Z Scheduled h1-app-f9d8bc5d5-gpn6r: Successfully assigned default/h1-app-f9d8bc5d5-gpn6r to kind-worker3
+  2026-11-15T04:28:36Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h3z5 repetition 1 (20261115T043201Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h3z5/final-snapshots/20261115T043201Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-7fbb846f9d-85tws | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T04:34:09.220767Z Scheduled h1-app-7fbb846f9d-85tws: Successfully assigned default/h1-app-7fbb846f9d-85tws to kind-worker3
+  2026-11-15T04:34:09Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h3z6 repetition 1 (20261115T043719Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h3z6/final-snapshots/20261115T043719Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-849dc6499-xtpls | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T04:39:11.655837Z Scheduled h1-app-849dc6499-xtpls: Successfully assigned default/h1-app-849dc6499-xtpls to kind-worker3
+  2026-11-15T04:39:11Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h4z1 repetition 1 (20261115T044236Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h4z1/final-snapshots/20261115T044236Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-7b9565c67c-ktgmq | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T04:44:29.093814Z Scheduled h1-app-7b9565c67c-ktgmq: Successfully assigned default/h1-app-7b9565c67c-ktgmq to kind-worker3
+  2026-11-15T04:44:29Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h4z2 repetition 1 (20261115T044753Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h4z2/final-snapshots/20261115T044753Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-6b77b8458d-khxnt | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T04:49:46.510564Z Scheduled h1-app-6b77b8458d-khxnt: Successfully assigned default/h1-app-6b77b8458d-khxnt to kind-worker3
+  2026-11-15T04:49:46Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h4z3 repetition 1 (20261115T045311Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h4z3/final-snapshots/20261115T045311Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-5c6fcdb6c9-8thkk | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T04:55:04.675239Z Scheduled h1-app-5c6fcdb6c9-8thkk: Successfully assigned default/h1-app-5c6fcdb6c9-8thkk to kind-worker3
+  2026-11-15T04:55:04Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h4z4 repetition 1 (20261115T045829Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h4z4/final-snapshots/20261115T045829Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-d9b6797db-vsvds | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T05:00:22.404212Z Scheduled h1-app-d9b6797db-vsvds: Successfully assigned default/h1-app-d9b6797db-vsvds to kind-worker3
+  2026-11-15T05:00:22Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h4z5 repetition 1 (20261115T050347Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h4z5/final-snapshots/20261115T050347Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-5b6fd884f-452z2 | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T05:05:40.451866Z Scheduled h1-app-5b6fd884f-452z2: Successfully assigned default/h1-app-5b6fd884f-452z2 to kind-worker3
+  2026-11-15T05:05:40Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h4z6 repetition 1 (20261115T050905Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h4z6/final-snapshots/20261115T050905Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-7c5d85bcf6-swtf6 | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T05:10:58.302584Z Scheduled h1-app-7c5d85bcf6-swtf6: Successfully assigned default/h1-app-7c5d85bcf6-swtf6 to kind-worker3
+  2026-11-15T05:10:58Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h5z1 repetition 1 (20261115T051423Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h5z1/final-snapshots/20261115T051423Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-7fb6cf6988-dr4ng | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T05:16:15.758146Z Scheduled h1-app-7fb6cf6988-dr4ng: Successfully assigned default/h1-app-7fb6cf6988-dr4ng to kind-worker3
+  2026-11-15T05:16:15Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h5z2 repetition 1 (20261115T051925Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h5z2/final-snapshots/20261115T051925Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-5c4fcc86d5-kx8jg | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T05:21:18.669964Z Scheduled h1-app-5c4fcc86d5-kx8jg: Successfully assigned default/h1-app-5c4fcc86d5-kx8jg to kind-worker3
+  2026-11-15T05:21:18Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h5z3 repetition 1 (20261115T052443Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h5z3/final-snapshots/20261115T052443Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-c46c4879d-46ttz | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T05:26:36.079451Z Scheduled h1-app-c46c4879d-46ttz: Successfully assigned default/h1-app-c46c4879d-46ttz to kind-worker3
+  2026-11-15T05:26:36Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h5z4 repetition 1 (20261115T053001Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h5z4/final-snapshots/20261115T053001Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-647d5cf6dc-24bq2 | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T05:31:53.488292Z Scheduled h1-app-647d5cf6dc-24bq2: Successfully assigned default/h1-app-647d5cf6dc-24bq2 to kind-worker3
+  2026-11-15T05:31:53Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h5z5 repetition 1 (20261115T053518Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h5z5/final-snapshots/20261115T053518Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-76f4fddf44-82sp4 | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T05:37:10.896704Z Scheduled h1-app-76f4fddf44-82sp4: Successfully assigned default/h1-app-76f4fddf44-82sp4 to kind-worker3
+  2026-11-15T05:37:10Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h5z6 repetition 1 (20261115T054035Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h5z6/final-snapshots/20261115T054035Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-7d5796f865-rmbn6 | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T05:42:13.275733Z Scheduled h1-app-7d5796f865-rmbn6: Successfully assigned default/h1-app-7d5796f865-rmbn6 to kind-worker3
+  2026-11-15T05:42:13Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h6z1 repetition 1 (20261115T054538Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h6z1/final-snapshots/20261115T054538Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-5c885558f5-gs2pg | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T05:47:15.678163Z Scheduled h1-app-5c885558f5-gs2pg: Successfully assigned default/h1-app-5c885558f5-gs2pg to kind-worker3
+  2026-11-15T05:47:15Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h6z2 repetition 1 (20261115T055040Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h6z2/final-snapshots/20261115T055040Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-75f8b4d5db-ljbnj | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T05:52:33.079999Z Scheduled h1-app-75f8b4d5db-ljbnj: Successfully assigned default/h1-app-75f8b4d5db-ljbnj to kind-worker3
+  2026-11-15T05:52:33Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h6z3 repetition 1 (20261115T055558Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h6z3/final-snapshots/20261115T055558Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-b5567f985-4h6d7 | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T05:57:35.477250Z Scheduled h1-app-b5567f985-4h6d7: Successfully assigned default/h1-app-b5567f985-4h6d7 to kind-worker3
+  2026-11-15T05:57:35Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h6z4 repetition 1 (20261115T060100Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h6z4/final-snapshots/20261115T060100Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-7885c9fcb8-4jd67 | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T06:02:52.909793Z Scheduled h1-app-7885c9fcb8-4jd67: Successfully assigned default/h1-app-7885c9fcb8-4jd67 to kind-worker3
+  2026-11-15T06:02:52Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h6z5 repetition 1 (20261115T060618Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h6z5/final-snapshots/20261115T060618Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-6946b7c667-psfbm | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T06:07:55.286317Z Scheduled h1-app-6946b7c667-psfbm: Successfully assigned default/h1-app-6946b7c667-psfbm to kind-worker3
+  2026-11-15T06:07:55Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target
+
+C3_B2/h6z6 repetition 1 (20261115T061120Z)
+  Evidence: /home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/results/C3_B2/h6z6/final-snapshots/20261115T061120Z
+  Stimulus: cpu_boost
+  initial: HPA desired=5, Deployment=5, Pods=5, Ready=5, unassigned=0, placement=(2, 1, 2), skew=1
+  final: HPA desired=6, Deployment=6, Pods=6, Ready=6, unassigned=0, placement=(2, 1, 3), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-5b7c9684b6-29b2g | Running | kind-worker3 | PodScheduled=True ()
+  2026-11-15T06:12:57.669947Z Scheduled h1-app-5b7c9684b6-29b2g: Successfully assigned default/h1-app-5b7c9684b6-29b2g to kind-worker3
+  2026-11-15T06:12:57Z SuccessfulRescale h1-app: New size: 6; reason: cpu resource utilization (percentage of request) above target

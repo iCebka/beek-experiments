@@ -1,0 +1,245 @@
+{
+  "campaigns": [
+    {
+      "family": "C3_pure",
+      "campaign_id": "repeat-c3",
+      "expected": 2,
+      "completed": 2,
+      "missing_slots": [],
+      "campaign_directory": "/home/satt/icebka/usfq/thesis/new-reprod/kind-exhaustive-correspond/failure_cases/C3_pure/campaigns/repeat-c3",
+      "manifest": {
+        "campaign_id": "repeat-c3",
+        "cases": [
+          "h1z1",
+          "h2z2"
+        ],
+        "created_utc": "2026-12-08T00:30:15Z",
+        "family": "C3_pure",
+        "note": "Completed means Bash exit 0 plus expected files; it is NOT a scheduling verdict",
+        "reference_dir": "w_HPA",
+        "repetitions": 1,
+        "runner_environment": {
+          "METRICS_TIMEOUT_SECONDS": "240",
+          "OBSERVE_SECONDS": "200",
+          "READY_TIMEOUT_SECONDS": "240"
+        },
+        "source_hashes": {
+          "runner_sha256": "e8224a73d9030bf9597653bc649ebc14e82c6daa0473a82762131d2b0c789670",
+          "yaml_sha256": "04e8ccb3e8d17f870fbf4b1e7610daa6965f93d0a8e11345e582fbb7c109f1ae"
+        }
+      }
+    }
+  ],
+  "runs": [
+    {
+      "family": "C3_pure",
+      "case": "h1z1",
+      "campaign_id": "repeat-c3",
+      "repetition": 1,
+      "run_id": "20261208T003015Z",
+      "snapshot": "/home/satt/icebka/usfq/thesis/new-reprod/kind-exhaustive-correspond/failure_cases/C3_pure/h1z1/final-snapshots/20261208T003015Z",
+      "initial": {
+        "capture_time": "2026-12-08T00:31:46.763501081Z",
+        "deployment_replicas": 5,
+        "deployment_ready": 5,
+        "hpa_desired": 5,
+        "hpa_current": 5,
+        "hpa_min": 5,
+        "hpa_max": 6,
+        "hpa_uid": "004eb6e8-eead-4691-ada2-76341299e48a",
+        "deployment_uid": "c8cab654-d6b6-41be-ba9c-91d4492e7c72",
+        "pods": 5,
+        "ready": 5,
+        "unassigned": 0,
+        "placement": [
+          1,
+          2,
+          2
+        ],
+        "skew": 1,
+        "other_nodes": {},
+        "image_ids": {
+          "docker.io/library/import-2026-12-02@sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b": 5
+        }
+      },
+      "final": {
+        "capture_time": "2026-12-08T00:35:07.935400094Z",
+        "deployment_replicas": 6,
+        "deployment_ready": 5,
+        "hpa_desired": 6,
+        "hpa_current": 6,
+        "hpa_min": 5,
+        "hpa_max": 6,
+        "hpa_uid": "004eb6e8-eead-4691-ada2-76341299e48a",
+        "deployment_uid": "c8cab654-d6b6-41be-ba9c-91d4492e7c72",
+        "pods": 6,
+        "ready": 5,
+        "unassigned": 1,
+        "placement": [
+          1,
+          2,
+          2
+        ],
+        "skew": 1,
+        "other_nodes": {},
+        "image_ids": {
+          "docker.io/library/import-2026-12-02@sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b": 5
+        }
+      },
+      "initial_admissible": true,
+      "scale_up_observed": true,
+      "one_additional_pod": true,
+      "stimulus": {
+        "mode": "cpu_boost",
+        "boost_pod": "h1-app-5959c8bf96-tts6j",
+        "boost_applied": true,
+        "boost_start": "2026-12-08T00:31:47.048410943Z",
+        "boost_end": "2026-12-08T00:31:47.930292531Z"
+      },
+      "new_pods": [
+        {
+          "uid": "3a4efd95-f1b5-4aa5-9d5d-a64579925b75",
+          "name": "h1-app-5959c8bf96-sk9rp",
+          "phase": "Pending",
+          "node": null,
+          "pod_scheduled": {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-08T00:32:26Z",
+            "message": "0/4 nodes are available: 1 node(s) didn't match pod topology spread constraints (missing required label), 1 node(s) had untolerated taint {node-role.kubernetes.io/master: }, 3 node(s) didn't match pod topology spread constraints. preemption: 0/4 nodes are available: 1 Preemption is not helpful for scheduling, 3 No preemption victims found for incoming pod.",
+            "reason": "Unschedulable",
+            "status": "False",
+            "type": "PodScheduled"
+          }
+        }
+      ],
+      "events": [
+        {
+          "first_time": "2026-12-08T00:32:26Z",
+          "last_time": "2026-12-08T00:32:26Z",
+          "reason": "FailedScheduling",
+          "uid": "3a4efd95-f1b5-4aa5-9d5d-a64579925b75",
+          "name": "h1-app-5959c8bf96-sk9rp",
+          "message": "0/4 nodes are available: 1 node(s) didn't match pod topology spread constraints (missing required label), 1 node(s) had untolerated taint {node-role.kubernetes.io/master: }, 3 node(s) didn't match pod topology spread constraints. preemption: 0/4 nodes are available: 1 Preemption is not helpful for scheduling, 3 No preemption victims found for incoming pod.",
+          "count": 1
+        },
+        {
+          "first_time": "2026-12-08T00:32:26Z",
+          "last_time": "2026-12-08T00:32:26Z",
+          "reason": "SuccessfulRescale",
+          "uid": "004eb6e8-eead-4691-ada2-76341299e48a",
+          "name": "h1-app",
+          "message": "New size: 6; reason: cpu resource utilization (percentage of request) above target",
+          "count": 1
+        }
+      ],
+      "schedulability": "violation_observed",
+      "balance": "not_applicable",
+      "notes": [],
+      "campaign_directory": "/home/satt/icebka/usfq/thesis/new-reprod/kind-exhaustive-correspond/failure_cases/C3_pure/campaigns/repeat-c3"
+    },
+    {
+      "family": "C3_pure",
+      "case": "h2z2",
+      "campaign_id": "repeat-c3",
+      "repetition": 1,
+      "run_id": "20261208T003535Z",
+      "snapshot": "/home/satt/icebka/usfq/thesis/new-reprod/kind-exhaustive-correspond/failure_cases/C3_pure/h2z2/final-snapshots/20261208T003535Z",
+      "initial": {
+        "capture_time": "2026-12-08T00:36:51.951698081Z",
+        "deployment_replicas": 5,
+        "deployment_ready": 5,
+        "hpa_desired": 5,
+        "hpa_current": 5,
+        "hpa_min": 5,
+        "hpa_max": 6,
+        "hpa_uid": "e1098eef-a27a-4986-9c50-58762d6b5a4b",
+        "deployment_uid": "cf79bf8e-0193-46f8-a478-cd1c9ee0912c",
+        "pods": 5,
+        "ready": 5,
+        "unassigned": 0,
+        "placement": [
+          2,
+          1,
+          2
+        ],
+        "skew": 1,
+        "other_nodes": {},
+        "image_ids": {
+          "docker.io/library/import-2026-12-02@sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b": 5
+        }
+      },
+      "final": {
+        "capture_time": "2026-12-08T00:40:12.987829693Z",
+        "deployment_replicas": 6,
+        "deployment_ready": 6,
+        "hpa_desired": 6,
+        "hpa_current": 6,
+        "hpa_min": 5,
+        "hpa_max": 6,
+        "hpa_uid": "e1098eef-a27a-4986-9c50-58762d6b5a4b",
+        "deployment_uid": "cf79bf8e-0193-46f8-a478-cd1c9ee0912c",
+        "pods": 6,
+        "ready": 6,
+        "unassigned": 0,
+        "placement": [
+          2,
+          2,
+          2
+        ],
+        "skew": 0,
+        "other_nodes": {},
+        "image_ids": {
+          "docker.io/library/import-2026-12-02@sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b": 6
+        }
+      },
+      "initial_admissible": true,
+      "scale_up_observed": true,
+      "one_additional_pod": true,
+      "stimulus": {
+        "mode": "cpu_boost",
+        "boost_pod": "h1-app-55c8866b5d-4mwzz",
+        "boost_applied": true,
+        "boost_start": "2026-12-08T00:36:52.243798214Z",
+        "boost_end": "2026-12-08T00:36:52.983554709Z"
+      },
+      "new_pods": [
+        {
+          "uid": "44d54772-3dca-4a06-b40a-daf9ff055f27",
+          "name": "h1-app-55c8866b5d-r8mhn",
+          "phase": "Running",
+          "node": "kind-worker2",
+          "pod_scheduled": {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-08T00:37:16Z",
+            "status": "True",
+            "type": "PodScheduled"
+          }
+        }
+      ],
+      "events": [
+        {
+          "first_time": "2026-12-08T00:37:16Z",
+          "last_time": "2026-12-08T00:37:16Z",
+          "reason": "Scheduled",
+          "uid": "44d54772-3dca-4a06-b40a-daf9ff055f27",
+          "name": "h1-app-55c8866b5d-r8mhn",
+          "message": "Successfully assigned default/h1-app-55c8866b5d-r8mhn to kind-worker2",
+          "count": 1
+        },
+        {
+          "first_time": "2026-12-08T00:37:16Z",
+          "last_time": "2026-12-08T00:37:16Z",
+          "reason": "SuccessfulRescale",
+          "uid": "e1098eef-a27a-4986-9c50-58762d6b5a4b",
+          "name": "h1-app",
+          "message": "New size: 6; reason: cpu resource utilization (percentage of request) above target",
+          "count": 1
+        }
+      ],
+      "schedulability": "no_violation_at_endpoint",
+      "balance": "not_applicable",
+      "notes": [],
+      "campaign_directory": "/home/satt/icebka/usfq/thesis/new-reprod/kind-exhaustive-correspond/failure_cases/C3_pure/campaigns/repeat-c3"
+    }
+  ]
+}

@@ -1,2 +1,10 @@
 formal-exhaustive-verifications	formal-kivi-case-generator-results.tar.gz	formal-exhaustive-verifications/kivi-case-generator
 formal-exhaustive-verifications	formal-yaml-input-results.tar.gz	formal-exhaustive-verifications/yaml-input
+kind-exhaustive-correspond	kind-c3-pure-results.tar.gz	kind-exhaustive-correspond/results	C3_pure
+kind-exhaustive-correspond	kind-c3-b2-results.tar.gz	kind-exhaustive-correspond/results	C3_B2
+kind-exhaustive-correspond	kind-c3-b3-results.tar.gz	kind-exhaustive-correspond/results	C3_B3
+kind-exhaustive-correspond	kind-c3-b4-results.tar.gz	kind-exhaustive-correspond/results	C3_B4
+kind-exhaustive-correspond	kind-c3-b5-results.tar.gz	kind-exhaustive-correspond/results	C3_B5
+kind-exhaustive-correspond	kind-c3-b6-results.tar.gz	kind-exhaustive-correspond/results	C3_B6
+kind-exhaustive-correspond	kind-c3-pure-reproductions.tar.gz	kind-exhaustive-correspond/failure_cases/C3_pure	campaigns,h1z1,h2z2
+kind-exhaustive-correspond	kind-c3-b6-reproductions.tar.gz	kind-exhaustive-correspond/failure_cases/C3_B6	campaigns,h1z6,h2z2

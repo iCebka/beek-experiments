@@ -1,0 +1,5 @@
+kubernetes: v1.24.7
+kindest/node: v1.24.7
+kind: v0.17.0
+docker: 29.9.3
+kubectl: v1.24.17

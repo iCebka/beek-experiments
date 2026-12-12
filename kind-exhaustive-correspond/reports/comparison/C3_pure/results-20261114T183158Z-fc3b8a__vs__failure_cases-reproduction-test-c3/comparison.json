@@ -1,0 +1,447 @@
+{
+  "campaign_a": {
+    "family": "C3_pure",
+    "campaign_id": "20261114T183158Z-fc3b8a",
+    "expected": 36,
+    "completed": 36,
+    "missing_slots": [],
+    "campaign_directory": "/home/satt/icebka/usfq/thesis/new-reprod/kind-exhaustive-correspond/results/C3_pure/campaigns/20261114T183158Z-fc3b8a",
+    "manifest": {
+      "campaign_id": "20261114T183158Z-fc3b8a",
+      "cases": [
+        "h1z1",
+        "h1z2",
+        "h1z3",
+        "h1z4",
+        "h1z5",
+        "h1z6",
+        "h2z1",
+        "h2z2",
+        "h2z3",
+        "h2z4",
+        "h2z5",
+        "h2z6",
+        "h3z1",
+        "h3z2",
+        "h3z3",
+        "h3z4",
+        "h3z5",
+        "h3z6",
+        "h4z1",
+        "h4z2",
+        "h4z3",
+        "h4z4",
+        "h4z5",
+        "h4z6",
+        "h5z1",
+        "h5z2",
+        "h5z3",
+        "h5z4",
+        "h5z5",
+        "h5z6",
+        "h6z1",
+        "h6z2",
+        "h6z3",
+        "h6z4",
+        "h6z5",
+        "h6z6"
+      ],
+      "created_utc": "2026-11-14T18:31:58Z",
+      "family": "C3_pure",
+      "note": "Completed means Bash exit 0 plus expected files; it is NOT a scheduling verdict",
+      "reference_dir": "w_HPA",
+      "repetitions": 1,
+      "runner_environment": {
+        "METRICS_TIMEOUT_SECONDS": "240",
+        "OBSERVE_SECONDS": "200",
+        "READY_TIMEOUT_SECONDS": "240"
+      },
+      "source_hashes": {
+        "runner_sha256": "e8224a73d9030bf9597653bc649ebc14e82c6daa0473a82762131d2b0c789670",
+        "yaml_sha256": "04e8ccb3e8d17f870fbf4b1e7610daa6965f93d0a8e11345e582fbb7c109f1ae"
+      }
+    }
+  },
+  "campaign_b": {
+    "family": "C3_pure",
+    "campaign_id": "reproduction-test-c3",
+    "expected": 2,
+    "completed": 2,
+    "missing_slots": [],
+    "campaign_directory": "/home/satt/icebka/usfq/thesis/new-reprod/kind-exhaustive-correspond/failure_cases/C3_pure/campaigns/reproduction-test-c3",
+    "manifest": {
+      "campaign_id": "reproduction-test-c3",
+      "cases": [
+        "h1z1",
+        "h2z2"
+      ],
+      "created_utc": "2026-12-02T03:00:32Z",
+      "family": "C3_pure",
+      "note": "Completed means Bash exit 0 plus expected files; it is NOT a scheduling verdict",
+      "reference_dir": "w_HPA",
+      "repetitions": 1,
+      "runner_environment": {
+        "METRICS_TIMEOUT_SECONDS": "240",
+        "OBSERVE_SECONDS": "200",
+        "READY_TIMEOUT_SECONDS": "240"
+      },
+      "source_hashes": {
+        "runner_sha256": "e8224a73d9030bf9597653bc649ebc14e82c6daa0473a82762131d2b0c789670",
+        "yaml_sha256": "04e8ccb3e8d17f870fbf4b1e7610daa6965f93d0a8e11345e582fbb7c109f1ae"
+      }
+    }
+  },
+  "scope": "B",
+  "ignored_a": [
+    [
+      "h1z2",
+      1
+    ],
+    [
+      "h1z3",
+      1
+    ],
+    [
+      "h1z4",
+      1
+    ],
+    [
+      "h1z5",
+      1
+    ],
+    [
+      "h1z6",
+      1
+    ],
+    [
+      "h2z1",
+      1
+    ],
+    [
+      "h2z3",
+      1
+    ],
+    [
+      "h2z4",
+      1
+    ],
+    [
+      "h2z5",
+      1
+    ],
+    [
+      "h2z6",
+      1
+    ],
+    [
+      "h3z1",
+      1
+    ],
+    [
+      "h3z2",
+      1
+    ],
+    [
+      "h3z3",
+      1
+    ],
+    [
+      "h3z4",
+      1
+    ],
+    [
+      "h3z5",
+      1
+    ],
+    [
+      "h3z6",
+      1
+    ],
+    [
+      "h4z1",
+      1
+    ],
+    [
+      "h4z2",
+      1
+    ],
+    [
+      "h4z3",
+      1
+    ],
+    [
+      "h4z4",
+      1
+    ],
+    [
+      "h4z5",
+      1
+    ],
+    [
+      "h4z6",
+      1
+    ],
+    [
+      "h5z1",
+      1
+    ],
+    [
+      "h5z2",
+      1
+    ],
+    [
+      "h5z3",
+      1
+    ],
+    [
+      "h5z4",
+      1
+    ],
+    [
+      "h5z5",
+      1
+    ],
+    [
+      "h5z6",
+      1
+    ],
+    [
+      "h6z1",
+      1
+    ],
+    [
+      "h6z2",
+      1
+    ],
+    [
+      "h6z3",
+      1
+    ],
+    [
+      "h6z4",
+      1
+    ],
+    [
+      "h6z5",
+      1
+    ],
+    [
+      "h6z6",
+      1
+    ]
+  ],
+  "ignored_b": [],
+  "protocol_checks": {
+    "reference_hashes": true,
+    "runner_environment": true
+  },
+  "rows": [
+    {
+      "family": "C3_pure",
+      "case": "h1z1",
+      "repetition": 1,
+      "status": "MATCH",
+      "match": true,
+      "missing": {},
+      "a": {
+        "run_id": "20261114T183158Z",
+        "snapshot": "/home/satt/icebka/usfq/thesis/new-reprod/kind-exhaustive-correspond/results/C3_pure/h1z1/final-snapshots/20261114T183158Z",
+        "initial": {
+          "deployment_replicas": 5,
+          "hpa_desired": 5,
+          "pods": 5,
+          "ready": 5,
+          "unassigned": 0,
+          "placement": [
+            1,
+            2,
+            2
+          ],
+          "skew": 1
+        },
+        "final": {
+          "deployment_replicas": 6,
+          "hpa_desired": 6,
+          "pods": 6,
+          "ready": 5,
+          "unassigned": 1,
+          "placement": [
+            1,
+            2,
+            2
+          ],
+          "skew": 1
+        },
+        "schedulability": "violation_observed",
+        "balance": "not_applicable",
+        "stimulus": "cpu_boost",
+        "initial_image_ids": [
+          "docker.io/icebka/beek-cpu-workload@sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b"
+        ],
+        "initial_image_digests": {
+          "sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b": 5
+        },
+        "notes": []
+      },
+      "b": {
+        "run_id": "20261202T030032Z",
+        "snapshot": "/home/satt/icebka/usfq/thesis/new-reprod/kind-exhaustive-correspond/failure_cases/C3_pure/h1z1/final-snapshots/20261202T030032Z",
+        "initial": {
+          "deployment_replicas": 5,
+          "hpa_desired": 5,
+          "pods": 5,
+          "ready": 5,
+          "unassigned": 0,
+          "placement": [
+            1,
+            2,
+            2
+          ],
+          "skew": 1
+        },
+        "final": {
+          "deployment_replicas": 6,
+          "hpa_desired": 6,
+          "pods": 6,
+          "ready": 5,
+          "unassigned": 1,
+          "placement": [
+            1,
+            2,
+            2
+          ],
+          "skew": 1
+        },
+        "schedulability": "violation_observed",
+        "balance": "not_applicable",
+        "stimulus": "cpu_boost",
+        "initial_image_ids": [
+          "docker.io/library/import-2026-12-02@sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b"
+        ],
+        "initial_image_digests": {
+          "sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b": 5
+        },
+        "notes": []
+      },
+      "checks": {
+        "reference_hashes": true,
+        "runner_environment": true,
+        "input_yaml": true,
+        "initial_image_identity": true,
+        "stimulus_mode": true,
+        "initial_state_zone_symmetric": true,
+        "final_state_exact": true,
+        "schedulability": true,
+        "balance": true,
+        "initial_admissible": true,
+        "scale_up_observed": true,
+        "one_additional_pod": true
+      }
+    },
+    {
+      "family": "C3_pure",
+      "case": "h2z2",
+      "repetition": 1,
+      "status": "MATCH",
+      "match": true,
+      "missing": {},
+      "a": {
+        "run_id": "20261114T190848Z",
+        "snapshot": "/home/satt/icebka/usfq/thesis/new-reprod/kind-exhaustive-correspond/results/C3_pure/h2z2/final-snapshots/20261114T190848Z",
+        "initial": {
+          "deployment_replicas": 5,
+          "hpa_desired": 5,
+          "pods": 5,
+          "ready": 5,
+          "unassigned": 0,
+          "placement": [
+            1,
+            2,
+            2
+          ],
+          "skew": 1
+        },
+        "final": {
+          "deployment_replicas": 6,
+          "hpa_desired": 6,
+          "pods": 6,
+          "ready": 6,
+          "unassigned": 0,
+          "placement": [
+            2,
+            2,
+            2
+          ],
+          "skew": 0
+        },
+        "schedulability": "no_violation_at_endpoint",
+        "balance": "not_applicable",
+        "stimulus": "cpu_boost",
+        "initial_image_ids": [
+          "docker.io/icebka/beek-cpu-workload@sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b"
+        ],
+        "initial_image_digests": {
+          "sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b": 5
+        },
+        "notes": []
+      },
+      "b": {
+        "run_id": "20261202T030553Z",
+        "snapshot": "/home/satt/icebka/usfq/thesis/new-reprod/kind-exhaustive-correspond/failure_cases/C3_pure/h2z2/final-snapshots/20261202T030553Z",
+        "initial": {
+          "deployment_replicas": 5,
+          "hpa_desired": 5,
+          "pods": 5,
+          "ready": 5,
+          "unassigned": 0,
+          "placement": [
+            2,
+            1,
+            2
+          ],
+          "skew": 1
+        },
+        "final": {
+          "deployment_replicas": 6,
+          "hpa_desired": 6,
+          "pods": 6,
+          "ready": 6,
+          "unassigned": 0,
+          "placement": [
+            2,
+            2,
+            2
+          ],
+          "skew": 0
+        },
+        "schedulability": "no_violation_at_endpoint",
+        "balance": "not_applicable",
+        "stimulus": "cpu_boost",
+        "initial_image_ids": [
+          "docker.io/library/import-2026-12-02@sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b"
+        ],
+        "initial_image_digests": {
+          "sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b": 5
+        },
+        "notes": []
+      },
+      "checks": {
+        "reference_hashes": true,
+        "runner_environment": true,
+        "input_yaml": true,
+        "initial_image_identity": true,
+        "stimulus_mode": true,
+        "initial_state_zone_symmetric": true,
+        "final_state_exact": true,
+        "schedulability": true,
+        "balance": true,
+        "initial_admissible": true,
+        "scale_up_observed": true,
+        "one_additional_pod": true
+      }
+    }
+  ],
+  "counts": {
+    "MATCH": 2
+  }
+}

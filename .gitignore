@@ -22,3 +22,10 @@ __pycache__/
 /formal-exhaustive-verifications/yaml-input/audit-results-new/
 /formal-exhaustive-verifications/yaml-input/single-result-new/
 /formal-exhaustive-verifications/yaml-input/reproduction-new.log
+
+# Kind historical evidence
+/kind-exhaustive-correspond/results/
+
+# Kind campaign outputs and included reproductions
+/kind-exhaustive-correspond/failure_cases/*/campaigns/
+/kind-exhaustive-correspond/failure_cases/*/h[1-6]z[1-6]/

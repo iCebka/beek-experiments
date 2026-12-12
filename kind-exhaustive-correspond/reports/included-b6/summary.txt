@@ -1,0 +1,31 @@
+Kind snapshot observations
+Worker order: kind-worker, kind-worker2, kind-worker3.
+Endpoint observations, not formal intent verdicts.
+
+C3_B6 / reproduction-test-b6: 2/2 completed
+  Source: /home/satt/icebka/usfq/thesis/new-reprod/kind-exhaustive-correspond/failure_cases/C3_B6/campaigns/reproduction-test-b6
+  Runner environment: {'METRICS_TIMEOUT_SECONDS': '240', 'OBSERVE_SECONDS': '200', 'PLACEMENT_POLICY': 'zone-symmetric', 'READY_TIMEOUT_SECONDS': '240'}
+  Schedulability: {'no_violation_at_endpoint': 2}
+  Balance: {'no_violation_at_endpoint': 1, 'violation_observed': 1}
+
+C3_B6/h1z6 repetition 1 (20261202T031621Z)
+  Evidence: /home/satt/icebka/usfq/thesis/new-reprod/kind-exhaustive-correspond/failure_cases/C3_B6/h1z6/final-snapshots/20261202T031621Z
+  Stimulus: cpu_boost
+  initial: HPA desired=17, Deployment=17, Pods=17, Ready=17, unassigned=0, placement=(6, 5, 6), skew=1
+  final: HPA desired=18, Deployment=18, Pods=18, Ready=18, unassigned=0, placement=(6, 6, 6), skew=0
+  Schedulability: no_violation_at_endpoint
+  Balance: no_violation_at_endpoint
+  New Pod: h1-app-6964785d64-xmtnx | Running | kind-worker2 | PodScheduled=True ()
+  2026-12-02T03:17:47Z Scheduled h1-app-6964785d64-xmtnx: Successfully assigned default/h1-app-6964785d64-xmtnx to kind-worker2
+  2026-12-02T03:17:47Z SuccessfulRescale h1-app: New size: 18; reason: cpu resource utilization (percentage of request) above target
+
+C3_B6/h2z2 repetition 1 (20261202T031058Z)
+  Evidence: /home/satt/icebka/usfq/thesis/new-reprod/kind-exhaustive-correspond/failure_cases/C3_B6/h2z2/final-snapshots/20261202T031058Z
+  Stimulus: cpu_boost
+  initial: HPA desired=17, Deployment=17, Pods=17, Ready=17, unassigned=0, placement=(6, 5, 6), skew=1
+  final: HPA desired=18, Deployment=18, Pods=18, Ready=18, unassigned=0, placement=(6, 5, 7), skew=2
+  Schedulability: no_violation_at_endpoint
+  Balance: violation_observed
+  New Pod: h1-app-6fd48467cf-8dt55 | Running | kind-worker3 | PodScheduled=True ()
+  2026-12-02T03:12:54Z Scheduled h1-app-6fd48467cf-8dt55: Successfully assigned default/h1-app-6fd48467cf-8dt55 to kind-worker3
+  2026-12-02T03:12:54Z SuccessfulRescale h1-app: New size: 18; reason: cpu resource utilization (percentage of request) above target

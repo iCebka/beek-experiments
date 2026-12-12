@@ -1,0 +1,54 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: h1-app
+spec:
+  replicas: 5
+  selector:
+    matchLabels:
+      run: h1-app
+  template:
+    metadata:
+      labels:
+        run: h1-app
+    spec:
+      # Kivi: affinityRules=[{"isRequired":0,"weight":5,"labels":{"zone":2}}]
+      # The reproduction maps Kivi zone 1 -> A and zone 2 -> B.
+      affinity:
+        nodeAffinity:
+          preferredDuringSchedulingIgnoredDuringExecution:
+          - weight: 5
+            preference:
+              matchExpressions:
+              - key: zone
+                operator: In
+                values:
+                - B
+      containers:
+      - name: h1-app
+        image: icebka/beek-cpu-workload:0.1.0
+        imagePullPolicy: IfNotPresent
+        env:
+        - name: NORMAL_CPU_MILLICORES
+          value: "90"
+        - name: BOOST_CPU_MILLICORES
+          value: "240"
+        resources:
+          limits:
+            cpu: 250m
+          requests:
+            cpu: 100m
+      # Preserve the topology labels used in the validated C3 Kubernetes run.
+      topologySpreadConstraints:
+      - maxSkew: 6
+        topologyKey: zone
+        whenUnsatisfiable: DoNotSchedule
+        labelSelector:
+          matchLabels:
+            run: h1-app
+      - maxSkew: 6
+        topologyKey: node
+        whenUnsatisfiable: DoNotSchedule
+        labelSelector:
+          matchLabels:
+            run: h1-app

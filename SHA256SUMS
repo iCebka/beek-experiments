@@ -1,2 +1,10 @@
 543d97d3db41ec869abb8bac24dbdfe6055fffb00df8915d125fe0411bfe93c1  formal-kivi-case-generator-results.tar.gz
 5dfd2e8d10ab6e2569212b385c1095f6cd7048bc4712d5338b214d6ecf822bd4  formal-yaml-input-results.tar.gz
+fb8036d24d3e8a46f3c9be82e39235086a00549eb3a2fe31d18e9df5cd8c2c37  kind-c3-pure-results.tar.gz
+c023e92619946e38c3f0093f795256139737bd478d0c2fe94df10652bfc6e974  kind-c3-b2-results.tar.gz
+31aad993d6e7176a7097e8c3eb806b6fa8db206e6aa13355eae528a51885e736  kind-c3-b3-results.tar.gz
+eb4803020c3e6084d5024202d4f9b1e06541401a227299f72925cbac122f0a4f  kind-c3-b4-results.tar.gz
+d3073c205d3d39056db5e1ec4a45100591a80aaa3c3b8689520b2c84b3114ad7  kind-c3-b5-results.tar.gz
+7b4299a748fdba547cd1a1a1b5fa9f22a762561ee217bc7cff78c348c15d6c7d  kind-c3-b6-results.tar.gz
+9f155e5b2b1cbffb25171c1c5eed30683a14c7db5ab489094efc2ac650fd17c6  kind-c3-pure-reproductions.tar.gz
+cbb53aaf57ebfdb3ba8e6c1be078d49fc3f02eea5a64b39b9862d1512cee21b9  kind-c3-b6-reproductions.tar.gz

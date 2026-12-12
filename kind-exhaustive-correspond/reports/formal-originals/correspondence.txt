@@ -1,0 +1,25 @@
+Kind endpoint correspondence with formal verdicts
+Native: /home/satt/icebka/usfq/thesis/new-reprod/formal-exhaustive-verifications/kivi-case-generator/reports/originals/summary.csv
+YAML: /home/satt/icebka/usfq/thesis/new-reprod/formal-exhaustive-verifications/yaml-input/results/summary.csv
+Kind: reports/originals/runs.csv
+Assignments covered: 216/216
+Observed runs: 216
+Native/YAML verdict disagreements: 0
+
+Family     Runs  PASS    S    B  Match  Difference  Inconclusive  Missing
+C3_pure      36    35    1    0     36           0             0        0
+C3_B2        36     5    1   30     36           0             0        0
+C3_B3        36     4    2   30     36           0             0        0
+C3_B4        36     3    3   30     36           0             0        0
+C3_B5        36     2    4   30     36           0             0        0
+C3_B6        36     1    5   30     36           0             0        0
+
+MATCH: 216
+DIFFERENCE: 0
+INCONCLUSIVE: 0
+MISSING: 0
+
+Nonmatching rows:
+None
+
+Derived endpoint classifications, not a proof of equivalent Kubernetes executions.

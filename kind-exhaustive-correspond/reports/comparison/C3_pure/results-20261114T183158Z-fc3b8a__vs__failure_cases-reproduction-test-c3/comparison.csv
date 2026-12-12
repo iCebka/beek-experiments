@@ -1,0 +1,3 @@
+family,case,repetition,status,match,run_a,run_b,missing_a,missing_b,balance,final_state_exact,initial_admissible,initial_image_identity,initial_state_zone_symmetric,input_yaml,one_additional_pod,reference_hashes,runner_environment,scale_up_observed,schedulability,stimulus_mode
+C3_pure,h1z1,1,MATCH,True,20261114T183158Z,20261202T030032Z,,,True,True,True,True,True,True,True,True,True,True,True,True
+C3_pure,h2z2,1,MATCH,True,20261114T190848Z,20261202T030553Z,,,True,True,True,True,True,True,True,True,True,True,True,True

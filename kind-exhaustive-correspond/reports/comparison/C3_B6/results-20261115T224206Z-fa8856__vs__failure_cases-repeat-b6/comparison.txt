@@ -1,0 +1,62 @@
+Kind campaign comparison
+A: /home/satt/icebka/usfq/thesis/new-reprod/kind-exhaustive-correspond/results/C3_B6/campaigns/20261115T224206Z-fa8856 (36/36 completed)
+B: /home/satt/icebka/usfq/thesis/new-reprod/kind-exhaustive-correspond/failure_cases/C3_B6/campaigns/repeat-b6 (2/2 completed)
+Scope: B; 2 selected slots
+Extra slots outside scope: A=34, B=0
+Initial placement accepts zone-A symmetry; final worker counts are compared exactly.
+Image identity compares recorded SHA-256 digests and container counts, not repository prefixes.
+Comparison concerns saved endpoints and protocol inputs, not all transient states.
+
+C3_B6/h1z6 repetition 1: MATCH
+  A: /home/satt/icebka/usfq/thesis/new-reprod/kind-exhaustive-correspond/results/C3_B6/h1z6/final-snapshots/20261115T230813Z
+    Initial: {'deployment_replicas': 17, 'hpa_desired': 17, 'pods': 17, 'ready': 17, 'unassigned': 0, 'placement': [6, 5, 6], 'skew': 1}
+    Final: {'deployment_replicas': 18, 'hpa_desired': 18, 'pods': 18, 'ready': 18, 'unassigned': 0, 'placement': [6, 6, 6], 'skew': 0}
+    Outcomes: no_violation_at_endpoint, no_violation_at_endpoint; stimulus=cpu_boost
+    Image IDs: ['docker.io/icebka/beek-cpu-workload@sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b']
+    Image digests: {'sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b': 17}
+  B: /home/satt/icebka/usfq/thesis/new-reprod/kind-exhaustive-correspond/failure_cases/C3_B6/h1z6/final-snapshots/20261208T004550Z
+    Initial: {'deployment_replicas': 17, 'hpa_desired': 17, 'pods': 17, 'ready': 17, 'unassigned': 0, 'placement': [6, 5, 6], 'skew': 1}
+    Final: {'deployment_replicas': 18, 'hpa_desired': 18, 'pods': 18, 'ready': 18, 'unassigned': 0, 'placement': [6, 6, 6], 'skew': 0}
+    Outcomes: no_violation_at_endpoint, no_violation_at_endpoint; stimulus=cpu_boost
+    Image IDs: ['docker.io/library/import-2026-12-02@sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b']
+    Image digests: {'sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b': 17}
+  reference_hashes: OK
+  runner_environment: OK
+  input_yaml: OK
+  initial_image_identity: OK
+  stimulus_mode: OK
+  initial_state_zone_symmetric: OK
+  final_state_exact: OK
+  schedulability: OK
+  balance: OK
+  initial_admissible: OK
+  scale_up_observed: OK
+  one_additional_pod: OK
+C3_B6/h2z2 repetition 1: MATCH
+  A: /home/satt/icebka/usfq/thesis/new-reprod/kind-exhaustive-correspond/results/C3_B6/h2z2/final-snapshots/20261115T231846Z
+    Initial: {'deployment_replicas': 17, 'hpa_desired': 17, 'pods': 17, 'ready': 17, 'unassigned': 0, 'placement': [6, 5, 6], 'skew': 1}
+    Final: {'deployment_replicas': 18, 'hpa_desired': 18, 'pods': 18, 'ready': 18, 'unassigned': 0, 'placement': [6, 5, 7], 'skew': 2}
+    Outcomes: no_violation_at_endpoint, violation_observed; stimulus=cpu_boost
+    Image IDs: ['docker.io/icebka/beek-cpu-workload@sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b']
+    Image digests: {'sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b': 17}
+  B: /home/satt/icebka/usfq/thesis/new-reprod/kind-exhaustive-correspond/failure_cases/C3_B6/h2z2/final-snapshots/20261208T004041Z
+    Initial: {'deployment_replicas': 17, 'hpa_desired': 17, 'pods': 17, 'ready': 17, 'unassigned': 0, 'placement': [6, 5, 6], 'skew': 1}
+    Final: {'deployment_replicas': 18, 'hpa_desired': 18, 'pods': 18, 'ready': 18, 'unassigned': 0, 'placement': [6, 5, 7], 'skew': 2}
+    Outcomes: no_violation_at_endpoint, violation_observed; stimulus=cpu_boost
+    Image IDs: ['docker.io/library/import-2026-12-02@sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b']
+    Image digests: {'sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b': 17}
+  reference_hashes: OK
+  runner_environment: OK
+  input_yaml: OK
+  initial_image_identity: OK
+  stimulus_mode: OK
+  initial_state_zone_symmetric: OK
+  final_state_exact: OK
+  schedulability: OK
+  balance: OK
+  initial_admissible: OK
+  scale_up_observed: OK
+  one_additional_pod: OK
+
+Matches: 2/2
+Statuses: {'MATCH': 2}

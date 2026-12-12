@@ -1,0 +1,255 @@
+{
+  "campaigns": [
+    {
+      "family": "C3_B6",
+      "campaign_id": "reproduction-test-b6",
+      "expected": 2,
+      "completed": 2,
+      "missing_slots": [],
+      "campaign_directory": "/home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/failure_cases/C3_B6/campaigns/reproduction-test-b6",
+      "manifest": {
+        "campaign_id": "reproduction-test-b6",
+        "cases": [
+          "h2z2",
+          "h1z6"
+        ],
+        "created_utc": "2026-12-02T03:10:58Z",
+        "family": "C3_B6",
+        "note": "Completed means evidence present, not a Kivi verdict",
+        "reference_dir": "C3_B6/w_HPA",
+        "repetitions": 1,
+        "runner_environment": {
+          "METRICS_TIMEOUT_SECONDS": "240",
+          "OBSERVE_SECONDS": "200",
+          "PLACEMENT_POLICY": "zone-symmetric",
+          "READY_TIMEOUT_SECONDS": "240"
+        },
+        "source_hashes": {
+          "analyzer_sha256": "a7bc6c061fd0fc4d317dd9c1cedb1dd30ffb0f3c077f874bea474b1fb2f3bcff",
+          "runner_sha256": "39d44189806978ae4770349dff86eca49d52f016a283b544d2f4248daecd4086",
+          "yaml_sha256": "1c4da5cce5c3e6330bc7f94965a40cda719ca4e0d9f72a2c6192601247add94f"
+        }
+      }
+    }
+  ],
+  "runs": [
+    {
+      "family": "C3_B6",
+      "case": "h1z6",
+      "campaign_id": "reproduction-test-b6",
+      "repetition": 1,
+      "run_id": "20261202T031621Z",
+      "snapshot": "/home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/failure_cases/C3_B6/h1z6/final-snapshots/20261202T031621Z",
+      "initial": {
+        "capture_time": "2026-12-02T03:17:22.832633997Z",
+        "deployment_replicas": 17,
+        "deployment_ready": 17,
+        "hpa_desired": 17,
+        "hpa_current": 17,
+        "hpa_min": 17,
+        "hpa_max": 18,
+        "hpa_uid": "111f5aa4-c712-4d1b-aad7-9588dae19b1a",
+        "deployment_uid": "9138f3a4-44c4-4c50-9565-6cecedc6a332",
+        "pods": 17,
+        "ready": 17,
+        "unassigned": 0,
+        "placement": [
+          6,
+          5,
+          6
+        ],
+        "skew": 1,
+        "other_nodes": {},
+        "image_ids": {
+          "docker.io/library/import-2026-12-02@sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b": 17
+        }
+      },
+      "final": {
+        "capture_time": "2026-12-02T03:20:43.540991782Z",
+        "deployment_replicas": 18,
+        "deployment_ready": 18,
+        "hpa_desired": 18,
+        "hpa_current": 18,
+        "hpa_min": 17,
+        "hpa_max": 18,
+        "hpa_uid": "111f5aa4-c712-4d1b-aad7-9588dae19b1a",
+        "deployment_uid": "9138f3a4-44c4-4c50-9565-6cecedc6a332",
+        "pods": 18,
+        "ready": 18,
+        "unassigned": 0,
+        "placement": [
+          6,
+          6,
+          6
+        ],
+        "skew": 0,
+        "other_nodes": {},
+        "image_ids": {
+          "docker.io/library/import-2026-12-02@sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b": 18
+        }
+      },
+      "initial_admissible": true,
+      "scale_up_observed": true,
+      "one_additional_pod": true,
+      "stimulus": {
+        "boost_applied": true,
+        "boost_pod": "h1-app-6964785d64-49jdw",
+        "deployment_desired_at_gate": 17,
+        "detected_or_applied_at_utc": "2026-12-02T03:17:23.534030+00:00",
+        "hpa_cpu_utilization_at_gate_percent": 90,
+        "hpa_desired_at_gate": 17,
+        "mode": "cpu_boost",
+        "note": "CPU boost command executed.",
+        "boost_start": "2026-12-02T03:17:23.228296374Z",
+        "boost_end": "2026-12-02T03:17:23.519552761Z"
+      },
+      "new_pods": [
+        {
+          "uid": "83ede5b0-7f6a-40e8-8494-38e22506881b",
+          "name": "h1-app-6964785d64-xmtnx",
+          "phase": "Running",
+          "node": "kind-worker2",
+          "pod_scheduled": {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-02T03:17:47Z",
+            "status": "True",
+            "type": "PodScheduled"
+          }
+        }
+      ],
+      "events": [
+        {
+          "first_time": "2026-12-02T03:17:47Z",
+          "last_time": "2026-12-02T03:17:47Z",
+          "reason": "Scheduled",
+          "uid": "83ede5b0-7f6a-40e8-8494-38e22506881b",
+          "name": "h1-app-6964785d64-xmtnx",
+          "message": "Successfully assigned default/h1-app-6964785d64-xmtnx to kind-worker2",
+          "count": 1
+        },
+        {
+          "first_time": "2026-12-02T03:17:47Z",
+          "last_time": "2026-12-02T03:17:47Z",
+          "reason": "SuccessfulRescale",
+          "uid": "111f5aa4-c712-4d1b-aad7-9588dae19b1a",
+          "name": "h1-app",
+          "message": "New size: 18; reason: cpu resource utilization (percentage of request) above target",
+          "count": 1
+        }
+      ],
+      "schedulability": "no_violation_at_endpoint",
+      "balance": "no_violation_at_endpoint",
+      "notes": [],
+      "campaign_directory": "/home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/failure_cases/C3_B6/campaigns/reproduction-test-b6"
+    },
+    {
+      "family": "C3_B6",
+      "case": "h2z2",
+      "campaign_id": "reproduction-test-b6",
+      "repetition": 1,
+      "run_id": "20261202T031058Z",
+      "snapshot": "/home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/failure_cases/C3_B6/h2z2/final-snapshots/20261202T031058Z",
+      "initial": {
+        "capture_time": "2026-12-02T03:12:30.045533128Z",
+        "deployment_replicas": 17,
+        "deployment_ready": 17,
+        "hpa_desired": 17,
+        "hpa_current": 17,
+        "hpa_min": 17,
+        "hpa_max": 18,
+        "hpa_uid": "40505405-6993-4e77-9364-b45e54c4749e",
+        "deployment_uid": "f99cbe35-6974-420e-a3c4-7f7e747eb107",
+        "pods": 17,
+        "ready": 17,
+        "unassigned": 0,
+        "placement": [
+          6,
+          5,
+          6
+        ],
+        "skew": 1,
+        "other_nodes": {},
+        "image_ids": {
+          "docker.io/library/import-2026-12-02@sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b": 17
+        }
+      },
+      "final": {
+        "capture_time": "2026-12-02T03:15:50.808369130Z",
+        "deployment_replicas": 18,
+        "deployment_ready": 18,
+        "hpa_desired": 18,
+        "hpa_current": 18,
+        "hpa_min": 17,
+        "hpa_max": 18,
+        "hpa_uid": "40505405-6993-4e77-9364-b45e54c4749e",
+        "deployment_uid": "f99cbe35-6974-420e-a3c4-7f7e747eb107",
+        "pods": 18,
+        "ready": 18,
+        "unassigned": 0,
+        "placement": [
+          6,
+          5,
+          7
+        ],
+        "skew": 2,
+        "other_nodes": {},
+        "image_ids": {
+          "docker.io/library/import-2026-12-02@sha256:51e15783e93e4b0488dec71a1b97a3c34cef4b9cc32bc4b8001c98835121931b": 18
+        }
+      },
+      "initial_admissible": true,
+      "scale_up_observed": true,
+      "one_additional_pod": true,
+      "stimulus": {
+        "boost_applied": true,
+        "boost_pod": "h1-app-6fd48467cf-2nvxv",
+        "deployment_desired_at_gate": 17,
+        "detected_or_applied_at_utc": "2026-12-02T03:12:30.801862+00:00",
+        "hpa_cpu_utilization_at_gate_percent": 89,
+        "hpa_desired_at_gate": 17,
+        "mode": "cpu_boost",
+        "note": "CPU boost command executed.",
+        "boost_start": "2026-12-02T03:12:30.425265214Z",
+        "boost_end": "2026-12-02T03:12:30.787820886Z"
+      },
+      "new_pods": [
+        {
+          "uid": "25891756-1f66-43c2-a643-ace8148779f3",
+          "name": "h1-app-6fd48467cf-8dt55",
+          "phase": "Running",
+          "node": "kind-worker3",
+          "pod_scheduled": {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-02T03:12:54Z",
+            "status": "True",
+            "type": "PodScheduled"
+          }
+        }
+      ],
+      "events": [
+        {
+          "first_time": "2026-12-02T03:12:54Z",
+          "last_time": "2026-12-02T03:12:54Z",
+          "reason": "Scheduled",
+          "uid": "25891756-1f66-43c2-a643-ace8148779f3",
+          "name": "h1-app-6fd48467cf-8dt55",
+          "message": "Successfully assigned default/h1-app-6fd48467cf-8dt55 to kind-worker3",
+          "count": 1
+        },
+        {
+          "first_time": "2026-12-02T03:12:54Z",
+          "last_time": "2026-12-02T03:12:54Z",
+          "reason": "SuccessfulRescale",
+          "uid": "40505405-6993-4e77-9364-b45e54c4749e",
+          "name": "h1-app",
+          "message": "New size: 18; reason: cpu resource utilization (percentage of request) above target",
+          "count": 1
+        }
+      ],
+      "schedulability": "no_violation_at_endpoint",
+      "balance": "violation_observed",
+      "notes": [],
+      "campaign_directory": "/home/satt/icebka/usfq/thesis/reprod/kind-exhaustive-correspond/failure_cases/C3_B6/campaigns/reproduction-test-b6"
+    }
+  ]
+}
