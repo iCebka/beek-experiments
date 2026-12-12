@@ -1,0 +1,18 @@
+Observed verdict correspondence: YAML input vs native Kivi
+PASS = no reported violation; S = schedulability; B = node balance
+
+Case       N   YAML(P/S/B)   Native(P/S/B)   Match  Mismatch  Missing  Inconclusive
+C3          36   35/1/0        35/1/0             36         0        0             0
+C3_B2       36   5/1/30        5/1/30             36         0        0             0
+C3_B3       36   4/2/30        4/2/30             36         0        0             0
+C3_B4       36   3/3/30        3/3/30             36         0        0             0
+C3_B5       36   2/4/30        2/4/30             36         0        0             0
+C3_B6       36   1/5/30        1/5/30             36         0        0             0
+Total      216   50/16/150     50/16/150         216         0        0             0
+
+Correspondence: 216/216 (100.00%)
+
+Discrepancies:
+None
+
+This compares observed verdicts in the tested domain, not model equivalence.

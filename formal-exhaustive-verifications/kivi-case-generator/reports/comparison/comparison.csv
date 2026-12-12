@@ -1,0 +1,7 @@
+case,h,z,historical_verdict,reproduced_verdict,intent_equal,generator_bytes_equal,promela_equal,different_promela,trace_equal,historical_seconds,reproduced_seconds,status,notes
+c3,1,1,S,S,True,True,True,,True,1.18,1.56,MATCH,
+c3-b2,1,1,S,S,True,True,True,,True,1.21,1.22,MATCH,
+c3-b3,1,1,S,S,True,True,True,,True,1.24,1.22,MATCH,
+c3-b4,1,1,S,S,True,True,True,,True,1.31,1.25,MATCH,
+c3-b5,1,1,S,S,True,True,True,,True,1.29,1.27,MATCH,
+c3-b6,1,1,S,S,True,True,True,,True,1.28,1.29,MATCH,

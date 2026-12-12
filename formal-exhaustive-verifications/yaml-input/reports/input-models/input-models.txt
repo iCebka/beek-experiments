@@ -1,0 +1,63 @@
+Input dictionaries: native generate_S3(3) vs Beek YAML model builder
+Dictionary key order ignored; list order, field presence and types preserved.
+Native model reconstructed from the hash-checked archived generator; YAML model rebuilt and checked against saved model.json.
+MATCH_LABEL_RENAMED: equality after only the explicit, consistent workload-label renaming name=app -> run=h1-app.
+
+Case       N   Exact  Label renamed  Difference  Missing  Error  YAML archive match
+C3          36      0             36           0        0      0                  36
+C3_B2       36      0             36           0        0      0                  36
+C3_B3       36      0             36           0        0      0                  36
+C3_B4       36      0             36           0        0      0                  36
+C3_B5       36      0             36           0        0      0                  36
+C3_B6       36      0             36           0        0      0                  36
+Total      216      0            216           0        0      0                 216
+
+Raw differences by field path (full per-configuration details in differences.json):
+216  ONLY_NATIVE  /setup/podTemplates/0/labels/name
+216  ONLY_NATIVE  /setup/podTemplates/0/topoSpreadConstraints/0/labels/name
+216  ONLY_NATIVE  /setup/podTemplates/0/topoSpreadConstraints/1/labels/name
+216  ONLY_NATIVE  /setup/pods/0/labels/name
+216  ONLY_NATIVE  /setup/pods/1/labels/name
+108  ONLY_NATIVE  /setup/pods/10/labels/name
+ 72  ONLY_NATIVE  /setup/pods/11/labels/name
+ 72  ONLY_NATIVE  /setup/pods/12/labels/name
+ 72  ONLY_NATIVE  /setup/pods/13/labels/name
+ 36  ONLY_NATIVE  /setup/pods/14/labels/name
+ 36  ONLY_NATIVE  /setup/pods/15/labels/name
+ 36  ONLY_NATIVE  /setup/pods/16/labels/name
+216  ONLY_NATIVE  /setup/pods/2/labels/name
+216  ONLY_NATIVE  /setup/pods/3/labels/name
+216  ONLY_NATIVE  /setup/pods/4/labels/name
+144  ONLY_NATIVE  /setup/pods/5/labels/name
+144  ONLY_NATIVE  /setup/pods/6/labels/name
+144  ONLY_NATIVE  /setup/pods/7/labels/name
+108  ONLY_NATIVE  /setup/pods/8/labels/name
+108  ONLY_NATIVE  /setup/pods/9/labels/name
+216  ONLY_YAML    /setup/podTemplates/0/labels/run
+216  ONLY_YAML    /setup/podTemplates/0/topoSpreadConstraints/0/labels/run
+216  ONLY_YAML    /setup/podTemplates/0/topoSpreadConstraints/1/labels/run
+216  ONLY_YAML    /setup/pods/0/labels/run
+216  ONLY_YAML    /setup/pods/1/labels/run
+108  ONLY_YAML    /setup/pods/10/labels/run
+ 72  ONLY_YAML    /setup/pods/11/labels/run
+ 72  ONLY_YAML    /setup/pods/12/labels/run
+ 72  ONLY_YAML    /setup/pods/13/labels/run
+ 36  ONLY_YAML    /setup/pods/14/labels/run
+ 36  ONLY_YAML    /setup/pods/15/labels/run
+ 36  ONLY_YAML    /setup/pods/16/labels/run
+216  ONLY_YAML    /setup/pods/2/labels/run
+216  ONLY_YAML    /setup/pods/3/labels/run
+216  ONLY_YAML    /setup/pods/4/labels/run
+144  ONLY_YAML    /setup/pods/5/labels/run
+144  ONLY_YAML    /setup/pods/6/labels/run
+144  ONLY_YAML    /setup/pods/7/labels/run
+108  ONLY_YAML    /setup/pods/8/labels/run
+108  ONLY_YAML    /setup/pods/9/labels/run
+
+Residual differences after the permitted label renaming:
+None
+
+Errors / archive inconsistencies:
+None
+
+This checks the constructors before Kivi preprocessing. It does not inspect effective CLI/default intents or claim equivalence of verification executions.

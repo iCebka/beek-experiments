@@ -1,0 +1,16 @@
+Historical archives: 216/216
+Reproduced archives: 6/216
+Historical-only slots: 210
+MATCH: 6
+DIFFERENCE: 0
+INVALID: 0
+MISSING: 0
+Trace differences among matches: 0
+
+case h z historical reproduced status notes
+c3 1 1 S S MATCH  
+c3-b2 1 1 S S MATCH  
+c3-b3 1 1 S S MATCH  
+c3-b4 1 1 S S MATCH  
+c3-b5 1 1 S S MATCH  
+c3-b6 1 1 S S MATCH  

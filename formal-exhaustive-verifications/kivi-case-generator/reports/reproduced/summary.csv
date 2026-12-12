@@ -1,0 +1,7 @@
+case,h,z,expected,observed,result,violated_intent,failure_count,elapsed_seconds,generator_sha256,generator_matches_base,archive,error
+c3,1,1,S,S,MATCH,pod_always_schedulable,1,1.56,2ff440c7ba7d0e8a4b66ffbda1b3cd877a1bb4f2fdbcaf8f0f69bea3f6d90a9b,True,reproduced-results/c3/h1z1,
+c3-b2,1,1,S,S,MATCH,pod_always_schedulable,1,1.22,d405791d73a6db56e960e66f0a225f7c0370aad8ec85ecbb364373ba1a13510e,True,reproduced-results/c3-b2/h1z1,
+c3-b3,1,1,S,S,MATCH,pod_always_schedulable,1,1.22,34e386d8070e7a21f6dd90898deac95f9449dda5f5aa32ba69f861b84c8b6b1f,True,reproduced-results/c3-b3/h1z1,
+c3-b4,1,1,S,S,MATCH,pod_always_schedulable,1,1.25,8d7793b85e8e73406a271a3bc4216cbae8cae6f251613b94a15fe21a20f1a826,True,reproduced-results/c3-b4/h1z1,
+c3-b5,1,1,S,S,MATCH,pod_always_schedulable,1,1.27,ff9e3b37b95ca9de0a8a63b421d9757fe328cd5d1925b48071e153bd59aaa205,True,reproduced-results/c3-b5/h1z1,
+c3-b6,1,1,S,S,MATCH,pod_always_schedulable,1,1.29,de4ff14a85edb3761a145e9f535f61ffd84bb75756823ec8cb7b31e296859737,True,reproduced-results/c3-b6/h1z1,

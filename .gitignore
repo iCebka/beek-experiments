@@ -1,0 +1,24 @@
+
+# Local release assets
+/.release-assets/
+
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Kivi working directories
+**/Kivi/results/
+**/Kivi/temp/
+
+# Historical formal verification artifacts
+/formal-exhaustive-verifications/kivi-case-generator/results/
+/formal-exhaustive-verifications/yaml-input/results/
+
+# New formal verification outputs
+/formal-exhaustive-verifications/kivi-case-generator/reproduced-results/
+/formal-exhaustive-verifications/kivi-case-generator/reproduced-results-new/
+/formal-exhaustive-verifications/yaml-input/reproduced-results-new/
+/formal-exhaustive-verifications/yaml-input/audit-results-new/
+/formal-exhaustive-verifications/yaml-input/single-result-new/
+/formal-exhaustive-verifications/yaml-input/reproduction-new.log

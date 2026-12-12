@@ -1,0 +1,51 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: h1-app
+spec:
+  replicas: 14
+  selector:
+    matchLabels:
+      run: h1-app
+  template:
+    metadata:
+      labels:
+        run: h1-app
+    spec:
+      containers:
+      - name: h1-app
+        image: icebka/beek-cpu-workload:0.1.0
+        imagePullPolicy: IfNotPresent
+        env:
+        - name: NORMAL_CPU_MILLICORES
+          value: '90'
+        - name: BOOST_CPU_MILLICORES
+          value: '430'
+        resources:
+          limits:
+            cpu: 500m
+          requests:
+            cpu: 100m
+      topologySpreadConstraints:
+      - maxSkew: 1
+        topologyKey: zone
+        whenUnsatisfiable: DoNotSchedule
+        labelSelector:
+          matchLabels:
+            run: h1-app
+      - maxSkew: 1
+        topologyKey: node
+        whenUnsatisfiable: DoNotSchedule
+        labelSelector:
+          matchLabels:
+            run: h1-app
+      affinity:
+        nodeAffinity:
+          preferredDuringSchedulingIgnoredDuringExecution:
+          - weight: 5
+            preference:
+              matchExpressions:
+              - key: zone
+                operator: In
+                values:
+                - B

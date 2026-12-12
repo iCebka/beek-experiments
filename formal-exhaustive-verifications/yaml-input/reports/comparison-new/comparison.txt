@@ -1,0 +1,11 @@
+Historical archives: 216/216
+Reproduced archives: 216/216
+Historical-only slots: 0
+MATCH: 216
+DIFFERENCE: 0
+INVALID: 0
+MISSING: 0
+Trace differences among matches: 0
+
+Discrepancies:
+None

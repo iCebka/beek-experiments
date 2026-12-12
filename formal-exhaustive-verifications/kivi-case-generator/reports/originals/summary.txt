@@ -1,0 +1,11 @@
+Kivi case-generator archive analysis
+case       present  PASS    S    B  invalid  matches  absent
+c3              36    35    1    0        0       36       0
+c3-b2           36     5    1   30        0       36       0
+c3-b3           36     4    2   30        0       36       0
+c3-b4           36     3    3   30        0       36       0
+c3-b5           36     2    4   30        0       36       0
+c3-b6           36     1    5   30        0       36       0
+TOTAL          216    50   16  150        0      216       0
+
+Differences / invalid archives:
