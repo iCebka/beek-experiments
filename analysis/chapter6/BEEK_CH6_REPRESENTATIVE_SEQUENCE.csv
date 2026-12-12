@@ -1,0 +1,4 @@
+case,treatment,round,campaign_id,iteration,verified_h,verified_z,outcome,intent,rule_constraint,remaining_before,remaining_after,extra_removed,next_h,next_z,primary_evidence
+C3_B5,T11,round-01,20261119T083508454676Z_00fe4b64,0,1,1,VIOLATION,pod_always_schedulable,h>=2 OR z>=5,35,32,3,2,1,"iteration-000/verification/{counterexample.native.txt,reasoning.json,repair-problem.json,metrics.json,synthesis.json}"
+C3_B5,T11,round-01,20261119T083508454676Z_00fe4b64,1,2,1,VIOLATION,pod_balance_across_node,h<=1,31,2,29,1,5,"iteration-001/verification/{counterexample.native.txt,reasoning.json,repair-problem.json,metrics.json,synthesis.json}"
+C3_B5,T11,round-01,20261119T083508454676Z_00fe4b64,2,1,5,PASS,,,,,,,,"iteration-002/{metrics.json,inputs/deployment.yaml,inputs/materialization.json,verification/verification-result.json}"

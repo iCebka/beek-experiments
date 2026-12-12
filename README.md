@@ -175,3 +175,15 @@ output directories.
 | `artifacts-base-url.txt` | Release download URL. |
 | `SHA256SUMS` | Checksums of the distributed archives. |
 
+
+### Supplementary manuscript analysis
+
+The [`analysis/`](analysis/) directory provides scripts and derived
+evidence for recalculating the principal quantitative results used
+in Chapters 6 and 7 of the thesis.
+
+To regenerate the statistical summaries, distributions, verdict matrices
+and operational recovery results, follow [analysis/README.md](analysis/README.md).
+
+This analysis operates on the retained derived evidence and does not
+require downloading the raw release artifacts.

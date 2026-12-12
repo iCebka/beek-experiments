@@ -44,3 +44,6 @@ __pycache__/
 # Online CEGIS: revision-scoped rolling update
 /cegis-cycle-running-cluster/rolling-with-revision/results/
 /cegis-cycle-running-cluster/rolling-with-revision/reproduced-results/
+
+# Generated manuscript analysis
+/analysis/generated/
