@@ -1,0 +1,3 @@
+intents:
+- name: checkBalanceNode
+  maxSkew: 1

@@ -1,0 +1,47 @@
+{
+  "schema": "beek.verification-artifacts.v1",
+  "case_id": "beek_c3_b5_20261119T083508454676Z_00fe4b64_i002",
+  "metrics": {
+    "verify_fn_wall_time_s": 1.212937444,
+    "subprocess_wall_time_s_by_stage": {
+      "spin": 0.069053395,
+      "gcc": 1.049439798,
+      "pan_search": 0.091497112
+    },
+    "subprocess_count_by_stage": {
+      "spin": 1,
+      "gcc": 1,
+      "pan_search": 1
+    },
+    "artifact_persistence_wall_time_s": 0.006633279,
+    "total_wall_time_s": 1.220005381,
+    "timing_note": "Subprocess wall durations are contained within verify_fn time; do not sum them as independent stages"
+  },
+  "started_at_utc": "2026-11-19T08:35:11.014202+00:00",
+  "finished_at_utc": "2026-11-19T08:35:12.233912+00:00",
+  "model_sha256": "1367638e8d61f247ff5a8a57a822bb7c3f87cccc8a10c09b7aaa1b183324bc27",
+  "kivi_root": "/home/satt/icebka/usfq/thesis/code/beek-v010/Kivi",
+  "result": "PASS",
+  "pan_errors": 0,
+  "reason": "Completed pan search with zero errors",
+  "kivi_failure_count": 0,
+  "checked_intents": [
+    "pod_balance_across_node",
+    "pod_always_schedulable"
+  ],
+  "violating_intents_inferred_from_trace": [],
+  "generated_paths": {
+    "pml_dir": "/home/satt/icebka/usfq/thesis/code/beek-v010/Kivi/temp/beek_c3_b5_20261119T083508454676Z_00fe4b64_i002/3",
+    "result_dir": "/home/satt/icebka/usfq/thesis/code/beek-v010/Kivi/results/beek_c3_b5_20261119T083508454676Z_00fe4b64_i002"
+  },
+  "raw_trail_note": "Reconstructed Kivi-runner-like text; native verifier output is in counterexample.native.txt and failures.json",
+  "files": {
+    "model": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/model.json",
+    "stdout": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/kivi.stdout.txt",
+    "promela": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/promela",
+    "kivi_results": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/kivi_results",
+    "spin_generated": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/spin_generated",
+    "raw_trail": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/raw-trail.txt",
+    "native_counterexample": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/counterexample.native.txt"
+  }
+}

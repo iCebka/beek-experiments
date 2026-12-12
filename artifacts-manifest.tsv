@@ -8,3 +8,5 @@ kind-exhaustive-correspond	kind-c3-b5-results.tar.gz	kind-exhaustive-correspond/
 kind-exhaustive-correspond	kind-c3-b6-results.tar.gz	kind-exhaustive-correspond/results	C3_B6
 kind-exhaustive-correspond	kind-c3-pure-reproductions.tar.gz	kind-exhaustive-correspond/failure_cases/C3_pure	campaigns,h1z1,h2z2
 kind-exhaustive-correspond	kind-c3-b6-reproductions.tar.gz	kind-exhaustive-correspond/failure_cases/C3_B6	campaigns,h1z6,h2z2
+cegis-cycle-no-cluster	cegis-no-cluster-results.tar.gz	cegis-cycle-no-cluster	results
+cegis-cycle-no-cluster	cegis-no-cluster-reproductions.tar.gz	cegis-cycle-no-cluster	reproduced-results

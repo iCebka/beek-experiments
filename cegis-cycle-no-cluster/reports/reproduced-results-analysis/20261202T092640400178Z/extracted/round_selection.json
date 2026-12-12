@@ -1,0 +1,9 @@
+{
+  "rounds": [
+    "round-01",
+    "round-02",
+    "round-03"
+  ],
+  "pending_rounds": [],
+  "expected_campaigns": 72
+}

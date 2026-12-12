@@ -1,0 +1,79 @@
+{
+  "schema": "beek.materialization.v1",
+  "created_at_utc": "2026-11-19T08:35:11.004673+00:00",
+  "source_run_id": "beek_c3_b5_20261119T083508454676Z_00fe4b64_i001",
+  "source_case": "C3_B5",
+  "source_iteration": 1,
+  "next_iteration": 2,
+  "candidate": {
+    "hostname_skew": 1,
+    "zone_skew": 5
+  },
+  "changes": [
+    {
+      "parameter": "hostname_skew",
+      "input": "deployment",
+      "binding": {
+        "input": "deployment",
+        "resource": {
+          "kind": "Deployment",
+          "name": "h1-app"
+        },
+        "collection": "spec.template.spec.topologySpreadConstraints",
+        "match": {
+          "topologyKey": "node"
+        },
+        "field": "maxSkew"
+      },
+      "from": 2,
+      "to": 1,
+      "changed": true
+    },
+    {
+      "parameter": "zone_skew",
+      "input": "deployment",
+      "binding": {
+        "input": "deployment",
+        "resource": {
+          "kind": "Deployment",
+          "name": "h1-app"
+        },
+        "collection": "spec.template.spec.topologySpreadConstraints",
+        "match": {
+          "topologyKey": "zone"
+        },
+        "field": "maxSkew"
+      },
+      "from": 1,
+      "to": 5,
+      "changed": true
+    }
+  ],
+  "repair_spec_sha256": "deee77145f8b0a21bbfac44c78b6db5b3b7f35ccc4cecb7bccf6252e732e2b31",
+  "inputs": {
+    "cluster": {
+      "source_sha256": "c2dc4862dbee61abc4940a425e97c5550bd10de636612386b87a561b34a5f544",
+      "output_sha256": "c2dc4862dbee61abc4940a425e97c5550bd10de636612386b87a561b34a5f544"
+    },
+    "deployment": {
+      "source_sha256": "0cd9548ce9854f6112e650da011450a4705df5de7f74f98ce45a737787bdd5d0",
+      "output_sha256": "9ba8d3dceec71eda2b690695f4e9ceca4d7f6b5477e73ebcb6f7cc451a4d6ab7"
+    },
+    "initial_state": {
+      "source_sha256": "26482aeda85386396e5d3b8cbd8f079fa5ea1b42c5a061c6a7a472b5ee42e3ed",
+      "output_sha256": "26482aeda85386396e5d3b8cbd8f079fa5ea1b42c5a061c6a7a472b5ee42e3ed"
+    },
+    "hpa": {
+      "source_sha256": "7c1a614da143a70b060809484f8c616530b7e00c063ae870267d03eb227908c4",
+      "output_sha256": "7c1a614da143a70b060809484f8c616530b7e00c063ae870267d03eb227908c4"
+    },
+    "intents": {
+      "source_sha256": "3c27aa1698799a575b363730ff13d4d8ebf9420e514ba333d5cdd37322ca6ac5",
+      "output_sha256": "3c27aa1698799a575b363730ff13d4d8ebf9420e514ba333d5cdd37322ca6ac5"
+    },
+    "events": {
+      "source_sha256": "48b5192963ddb32f912a0b618be962370fb966b2ac7671acbcb94d67de334a87",
+      "output_sha256": "48b5192963ddb32f912a0b618be962370fb966b2ac7671acbcb94d67de334a87"
+    }
+  }
+}

@@ -29,3 +29,10 @@ __pycache__/
 # Kind campaign outputs and included reproductions
 /kind-exhaustive-correspond/failure_cases/*/campaigns/
 /kind-exhaustive-correspond/failure_cases/*/h[1-6]z[1-6]/
+
+# CEGIS without a running cluster
+/cegis-cycle-no-cluster/results/
+/cegis-cycle-no-cluster/reproduced-results/
+
+# Notebook checkpoints
+.ipynb_checkpoints/

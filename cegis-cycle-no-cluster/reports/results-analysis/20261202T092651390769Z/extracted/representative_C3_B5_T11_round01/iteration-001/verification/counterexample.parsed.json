@@ -1,0 +1,42 @@
+{
+  "violated_intents": [
+    "pod_balance_across_node"
+  ],
+  "steps": [
+    {
+      "index": 0,
+      "component": "CPU Change",
+      "description": "CPU change 3 on pod 2, now 11, and node 1, now 21"
+    },
+    {
+      "index": 1,
+      "component": "HPA",
+      "description": "Need to rescale, pod number change from 14 to 15"
+    },
+    {
+      "index": 2,
+      "component": "Deployment",
+      "description": "Too few replicas, need to create 1"
+    },
+    {
+      "index": 3,
+      "component": "Deployment",
+      "description": "Adding a new pod 15 to deployment 1"
+    },
+    {
+      "index": 4,
+      "component": "Scheduler",
+      "description": "Pod 15 is scheduled on node 3"
+    },
+    {
+      "index": 5,
+      "component": "Kubelet",
+      "description": "Created pod 15 on node 3, deployment 1 now have 15 replicas"
+    },
+    {
+      "index": 6,
+      "component": "checkBalanceNode",
+      "description": "The pods are unbalanced on Node! With a skew 2"
+    }
+  ]
+}

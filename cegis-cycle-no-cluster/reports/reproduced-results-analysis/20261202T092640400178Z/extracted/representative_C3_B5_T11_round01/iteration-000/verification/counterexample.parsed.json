@@ -1,0 +1,32 @@
+{
+  "violated_intents": [
+    "pod_always_schedulable"
+  ],
+  "steps": [
+    {
+      "index": 0,
+      "component": "CPU Change",
+      "description": "CPU change 3 on pod 2, now 11, and node 1, now 21"
+    },
+    {
+      "index": 1,
+      "component": "HPA",
+      "description": "Need to rescale, pod number change from 14 to 15"
+    },
+    {
+      "index": 2,
+      "component": "Deployment",
+      "description": "Too few replicas, need to create 1"
+    },
+    {
+      "index": 3,
+      "component": "Deployment",
+      "description": "Adding a new pod 15 to deployment 1"
+    },
+    {
+      "index": 4,
+      "component": "Scheduler - no_feasible_node",
+      "description": "No feasible node!"
+    }
+  ]
+}

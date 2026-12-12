@@ -1,0 +1,24 @@
+{
+  "rounds": [
+    "round-01",
+    "round-02",
+    "round-03",
+    "round-04",
+    "round-05",
+    "round-06",
+    "round-07",
+    "round-08",
+    "round-09",
+    "round-10"
+  ],
+  "pending_rounds": [],
+  "campaigns": 240,
+  "iterations": 1150,
+  "iteration_status": {
+    "MATCH": 1150
+  },
+  "checks": {
+    "passed": 48868
+  },
+  "issues": 0
+}

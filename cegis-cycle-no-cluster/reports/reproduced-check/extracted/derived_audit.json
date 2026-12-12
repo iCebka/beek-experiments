@@ -1,0 +1,258 @@
+{
+  "rounds": [
+    "round-01",
+    "round-02",
+    "round-03",
+    "round-04"
+  ],
+  "checks_passed": [
+    "nonempty unique rounds",
+    "96 campaign rows",
+    "96 unique campaign IDs",
+    "all 96 cells exactly once",
+    "campaigns PASS",
+    "all final candidates valid in reference",
+    "every campaign summary found in local original run",
+    "candidate history row count equal total calls",
+    "metric row count equal total calls",
+    "history and metrics matching count",
+    "history counts equal per-campaign calls",
+    "metric counts equal per-campaign calls",
+    "unique campaign iteration history",
+    "unique campaign iteration metrics",
+    "one PASS per campaign",
+    "366 rejected candidates (derived)",
+    "known history statuses",
+    "iteration warnings empty",
+    "exact counted search spaces",
+    "216 formal rows",
+    "all formal MATCH",
+    "all 216 model hashes distinct",
+    "216 per-case result consistency flags",
+    "216 pan outputs observed flags",
+    "50 pass completed",
+    "166 fails stop",
+    "50 pass pan 0",
+    "166 fails positive errors",
+    "96 contrasts (4 x 24)",
+    "all contrast cells exactly once",
+    "no cross-field errors"
+  ],
+  "errors": [],
+  "by_treatment": {
+    "T00": {
+      "n": 24,
+      "calls": 202,
+      "calls_mean": 8.416666666666666,
+      "calls_sd": 7.632406120510478,
+      "time_sum_s": 251.00795443899997,
+      "time_mean_s": 10.458664768291666,
+      "time_sd_s": 9.658447933237316,
+      "median_time_s": 4.9607530324999995,
+      "verification_time_sum_s": 246.445769602,
+      "reasoning_time_sum_s": 0.0,
+      "synthesis_time_sum_s": 0.60570782,
+      "minimal": 9,
+      "constraints_accepted": 0,
+      "z3_checks": 178,
+      "verification_share_aggregate": 0.9818245407911618
+    },
+    "T01": {
+      "n": 24,
+      "calls": 128,
+      "calls_mean": 5.333333333333333,
+      "calls_sd": 3.0455479505075242,
+      "time_sum_s": 157.906252952,
+      "time_mean_s": 6.579427206333333,
+      "time_sd_s": 4.000377706112113,
+      "median_time_s": 6.0998506245,
+      "verification_time_sum_s": 155.02988711199998,
+      "reasoning_time_sum_s": 0.0,
+      "synthesis_time_sum_s": 0.486596092,
+      "minimal": 24,
+      "constraints_accepted": 0,
+      "z3_checks": 104,
+      "verification_share_aggregate": 0.9817843449120767
+    },
+    "T10": {
+      "n": 24,
+      "calls": 68,
+      "calls_mean": 2.8333333333333335,
+      "calls_sd": 0.3806934938134405,
+      "time_sum_s": 81.89070918600001,
+      "time_mean_s": 3.4121128827500002,
+      "time_sd_s": 0.5489503904974874,
+      "median_time_s": 3.6240623025,
+      "verification_time_sum_s": 80.628201319,
+      "reasoning_time_sum_s": 0.011780897,
+      "synthesis_time_sum_s": 0.10172157400000001,
+      "minimal": 14,
+      "constraints_accepted": 44,
+      "z3_checks": 44,
+      "verification_share_aggregate": 0.984583014611188
+    },
+    "T11": {
+      "n": 24,
+      "calls": 64,
+      "calls_mean": 2.6666666666666665,
+      "calls_sd": 0.48154341234307685,
+      "time_sum_s": 77.346126348,
+      "time_mean_s": 3.2227552645,
+      "time_sd_s": 0.6923698527957501,
+      "median_time_s": 3.629542555,
+      "verification_time_sum_s": 76.11968676800001,
+      "reasoning_time_sum_s": 0.010530807,
+      "synthesis_time_sum_s": 0.146411742,
+      "minimal": 24,
+      "constraints_accepted": 40,
+      "z3_checks": 40,
+      "verification_share_aggregate": 0.9841434905934148
+    }
+  },
+  "paired": {
+    "Optimization effect with rules": {
+      "count": 24,
+      "saved_mean": 0.16666666666666666,
+      "saved_median": 0.0,
+      "saved_min": 0,
+      "saved_max": 1,
+      "pos": 4,
+      "zero": 20,
+      "neg": 0,
+      "time_mean_saved_s": 0.18935761825,
+      "time_median_saved_s": 0.023159882500000117,
+      "time_positive": 16,
+      "time_negative": 8
+    },
+    "Optimization effect without rules": {
+      "count": 24,
+      "saved_mean": 3.0833333333333335,
+      "saved_median": 0.0,
+      "saved_min": -5,
+      "saved_max": 17,
+      "pos": 9,
+      "zero": 9,
+      "neg": 6,
+      "time_mean_saved_s": 3.8792375619583326,
+      "time_median_saved_s": 0.15602861099999954,
+      "time_positive": 16,
+      "time_negative": 8
+    },
+    "Rule effect with optimization": {
+      "count": 24,
+      "saved_mean": 2.6666666666666665,
+      "saved_median": 2.0,
+      "saved_min": 0,
+      "saved_max": 7,
+      "pos": 16,
+      "zero": 8,
+      "neg": 0,
+      "time_mean_saved_s": 3.3566719418333335,
+      "time_median_saved_s": 2.4616549064999997,
+      "time_positive": 18,
+      "time_negative": 6
+    },
+    "Rule effect without optimization": {
+      "count": 24,
+      "saved_mean": 5.583333333333333,
+      "saved_median": 1.0,
+      "saved_min": -1,
+      "saved_max": 22,
+      "pos": 17,
+      "zero": 5,
+      "neg": 2,
+      "time_mean_saved_s": 7.046551885541667,
+      "time_median_saved_s": 1.2828583219999998,
+      "time_positive": 21,
+      "time_negative": 3
+    }
+  },
+  "minimal": {
+    "C3": {
+      "minimum_cost": [
+        1,
+        1
+      ],
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "C3_B2": {
+      "minimum_cost": [
+        1,
+        1
+      ],
+      "pairs": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "C3_B3": {
+      "minimum_cost": [
+        1,
+        2
+      ],
+      "pairs": [
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    "C3_B4": {
+      "minimum_cost": [
+        1,
+        3
+      ],
+      "pairs": [
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    "C3_B5": {
+      "minimum_cost": [
+        1,
+        4
+      ],
+      "pairs": [
+        [
+          1,
+          5
+        ]
+      ]
+    },
+    "C3_B6": {
+      "minimum_cost": [
+        1,
+        5
+      ],
+      "pairs": [
+        [
+          1,
+          6
+        ]
+      ]
+    }
+  },
+  "observed_verdicts": {
+    "B": 150,
+    "PASS": 50,
+    "S": 16
+  },
+  "history_status": {
+    "VIOLATION": 366,
+    "PASS": 96
+  },
+  "source_hashes_rows": 101
+}

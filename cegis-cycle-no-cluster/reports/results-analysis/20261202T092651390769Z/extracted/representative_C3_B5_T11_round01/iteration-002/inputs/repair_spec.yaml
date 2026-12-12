@@ -1,0 +1,35 @@
+schema: beek.repair-spec.v1
+objective: min_changes_then_distance
+
+# Values 'current' and 'original' are NOT duplicated here.
+# They are read from the actual YAML verified in this iteration.
+# The first iteration fixes original=current; later iterations use the
+# original_values from the first verification result.
+parameters:
+  hostname_skew:
+    type: int
+    domain: {min: 1, max: 6}
+    binding:
+      input: deployment
+      resource: {kind: Deployment, name: h1-app}
+      collection: spec.template.spec.topologySpreadConstraints
+      match: {topologyKey: node}
+      field: maxSkew
+    model_binding:
+      collection: setup.podTemplates[0].topoSpreadConstraints
+      match: {topologyKey: hostname}
+      field: maxSkew
+
+  zone_skew:
+    type: int
+    domain: {min: 1, max: 6}
+    binding:
+      input: deployment
+      resource: {kind: Deployment, name: h1-app}
+      collection: spec.template.spec.topologySpreadConstraints
+      match: {topologyKey: zone}
+      field: maxSkew
+    model_binding:
+      collection: setup.podTemplates[0].topoSpreadConstraints
+      match: {topologyKey: zone}
+      field: maxSkew

@@ -1,0 +1,16 @@
+Working on the intents: pod_balance_across_node pod_always_schedulable
+========================
+1 failure(s) are found!
+-----Failure #1-----
+Counterexample:
+[0][CPU Change] CPU change 3 on pod 2, now 11, and node 1, now 21
+[1][HPA] Need to rescale, pod number change from 14 to 15
+[2][Deployment] Too few replicas, need to create 1
+[3][Deployment] Adding a new pod 15 to deployment 1
+[4][Scheduler] Pod 15 is scheduled on node 3
+[5][Kubelet] Created pod 15 on node 3, deployment 1 now have 15 replicas
+[6][checkBalanceNode] The pods are unbalanced on Node! With a skew 2
+
+Summary:
+    1 failure(s) found!
+    Violating intent(s): pod_balance_across_node

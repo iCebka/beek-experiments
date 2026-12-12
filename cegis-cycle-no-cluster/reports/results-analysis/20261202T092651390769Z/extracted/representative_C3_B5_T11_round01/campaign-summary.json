@@ -1,0 +1,225 @@
+{
+  "schema": "beek.cegis-campaign.v1",
+  "campaign_id": "20261119T083508454676Z_00fe4b64",
+  "case": "C3_B5",
+  "status": "PASS",
+  "reason": "The candidate passed Kivi/SPIN verification within the model",
+  "max_verified_candidates": 35,
+  "objective": "min_changes_then_distance",
+  "objective_source": "repair_spec",
+  "collect_metrics": true,
+  "metrics_max_exact_space": 100000,
+  "verified_candidates": 2,
+  "total_verifications": 3,
+  "blocked_candidates": [
+    {
+      "hostname_skew": 1,
+      "zone_skew": 1
+    },
+    {
+      "hostname_skew": 2,
+      "zone_skew": 1
+    }
+  ],
+  "learned_constraints": [
+    {
+      "id": "vault_sched_k5",
+      "expression": {
+        "op": "or",
+        "args": [
+          {
+            "op": "ge",
+            "parameter": "hostname_skew",
+            "value": 2
+          },
+          {
+            "op": "ge",
+            "parameter": "zone_skew",
+            "value": 5
+          }
+        ]
+      },
+      "source_intent": "pod_always_schedulable",
+      "reasoning": {
+        "engine": "vault",
+        "rule": "topology_spread_schedulability",
+        "scope": "bounded_c3_three_nodes_domains_1_to_6",
+        "node_counts": {
+          "1": 5,
+          "2": 4,
+          "3": 5
+        },
+        "node_zones": {
+          "1": 1,
+          "2": 1,
+          "3": 2
+        },
+        "low_A_node": 2,
+        "single_B_node": 3,
+        "hostname_threshold_for_B": 2,
+        "zone_threshold_for_A": 5,
+        "explanation": "At least one of the two resource-eligible candidate nodes must pass hard topology spread after the same CPU/HPA prefix."
+      }
+    },
+    {
+      "id": "vault_balance_preferred_B_h1",
+      "expression": {
+        "op": "le",
+        "parameter": "hostname_skew",
+        "value": 1
+      },
+      "source_intent": "pod_balance_across_node",
+      "reasoning": {
+        "engine": "vault",
+        "rule": "topology_spread_balance",
+        "scope": "bounded_c3_three_nodes_domains_1_to_6",
+        "basis": "characterized Kivi C3-B preferred-zone scheduling behavior; verify against oracle before broadening",
+        "node_counts_before": {
+          "1": 5,
+          "2": 4,
+          "3": 5
+        },
+        "scheduled_node": 3,
+        "node_counts_after": {
+          "1": 5,
+          "2": 4,
+          "3": 6
+        },
+        "resulting_skew": 2,
+        "monitor_max_skew": 1,
+        "explanation": "Preferred zone-B node remains eligible for h>=2 and is selected in this characterized family; its placement violates checkBalanceNode."
+      }
+    }
+  ],
+  "history": [
+    {
+      "iteration": 0,
+      "candidate": {
+        "hostname_skew": 1,
+        "zone_skew": 1
+      },
+      "metrics_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-000/metrics.json",
+      "verification_status": "VIOLATION",
+      "violated_intents": [
+        "pod_always_schedulable"
+      ],
+      "verification_result_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-000/verification/verification-result.json",
+      "raw_trail_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-000/verification/raw-trail.txt",
+      "input_files": {
+        "cluster": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-000/verification/input_yamls/cluster.yaml",
+        "deployment": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-000/verification/input_yamls/deployment.yaml",
+        "initial_state": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-000/verification/input_yamls/initial_state.yaml",
+        "hpa": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-000/verification/input_yamls/hpa.yaml",
+        "intents": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-000/verification/input_yamls/intents.yaml",
+        "events": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-000/verification/input_yamls/events.yaml"
+      },
+      "proposed_next_candidate": {
+        "hostname_skew": 2,
+        "zone_skew": 1
+      },
+      "materialization_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/inputs/materialization.json"
+    },
+    {
+      "iteration": 1,
+      "candidate": {
+        "hostname_skew": 2,
+        "zone_skew": 1
+      },
+      "metrics_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/metrics.json",
+      "verification_status": "VIOLATION",
+      "violated_intents": [
+        "pod_balance_across_node"
+      ],
+      "verification_result_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/verification-result.json",
+      "raw_trail_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/raw-trail.txt",
+      "input_files": {
+        "cluster": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/input_yamls/cluster.yaml",
+        "deployment": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/input_yamls/deployment.yaml",
+        "initial_state": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/input_yamls/initial_state.yaml",
+        "hpa": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/input_yamls/hpa.yaml",
+        "intents": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/input_yamls/intents.yaml",
+        "events": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/input_yamls/events.yaml"
+      },
+      "proposed_next_candidate": {
+        "hostname_skew": 1,
+        "zone_skew": 5
+      },
+      "materialization_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/inputs/materialization.json"
+    },
+    {
+      "iteration": 2,
+      "candidate": {
+        "hostname_skew": 1,
+        "zone_skew": 5
+      },
+      "metrics_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/metrics.json",
+      "verification_status": "PASS",
+      "violated_intents": [],
+      "verification_result_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/verification-result.json",
+      "raw_trail_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/raw-trail.txt",
+      "input_files": {
+        "cluster": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/input_yamls/cluster.yaml",
+        "deployment": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/input_yamls/deployment.yaml",
+        "initial_state": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/input_yamls/initial_state.yaml",
+        "hpa": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/input_yamls/hpa.yaml",
+        "intents": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/input_yamls/intents.yaml",
+        "events": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/input_yamls/events.yaml"
+      },
+      "proposed_next_candidate": null
+    }
+  ],
+  "verified_candidate": {
+    "hostname_skew": 1,
+    "zone_skew": 5
+  },
+  "final_input_files": {
+    "cluster": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/input_yamls/cluster.yaml",
+    "deployment": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/input_yamls/deployment.yaml",
+    "initial_state": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/input_yamls/initial_state.yaml",
+    "hpa": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/input_yamls/hpa.yaml",
+    "intents": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/input_yamls/intents.yaml",
+    "events": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/input_yamls/events.yaml"
+  },
+  "last_verification_result_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/verification/verification-result.json",
+  "campaign_dir": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64",
+  "summary_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/campaign-summary.json",
+  "metrics": {
+    "total_wall_time_s": 3.787699788,
+    "stage_wall_time_s": {
+      "verification_and_artifacts": 3.727955552,
+      "verification_result": 0.016198039,
+      "counterexample_parsing": 9.4328e-05,
+      "reasoning": 0.000467219,
+      "repair_problem": 1.2884e-05,
+      "search_space_count": 0.000240383,
+      "synthesis": 0.00668728,
+      "materialization": 0.01146705,
+      "reconstruction_and_validation": 0.016391593,
+      "iteration_total": 3.783896148
+    },
+    "verification_wall_time_s": 3.727955552,
+    "reasoning_wall_time_s": 0.000467219,
+    "synthesis_wall_time_s": 0.00668728,
+    "subprocess_wall_time_s_by_stage": {
+      "spin": 0.209597072,
+      "gcc": 3.141971542,
+      "pan_search": 0.223086581,
+      "pan_replay": 0.124779136
+    },
+    "constraints_generated": 2,
+    "constraints_accepted": 2,
+    "additional_candidates_eliminated": 32,
+    "exact_search_space_measurements": 2,
+    "rules_examined": 4,
+    "rules_applicable": 2,
+    "rules_executed": 2,
+    "z3_check_count": 2,
+    "z3_solver_statistics_note": "Per-check native Z3 statistics are stored in each synthesis.json; not summed across calls",
+    "initial_model_build_note": "The initial model was supplied to run_beek_cegis; initial model construction time is excluded",
+    "iteration_metrics_paths": [
+      "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-000/metrics.json",
+      "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/metrics.json",
+      "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-002/metrics.json"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "beek.verification-artifacts.v1",
+  "case_id": "beek_c3_b5_20261202T082605110076Z_a1d957e0_i000",
+  "metrics": {
+    "verify_fn_wall_time_s": 1.22902207,
+    "subprocess_wall_time_s_by_stage": {
+      "spin": 0.068582288,
+      "gcc": 1.031727749,
+      "pan_search": 0.066065627,
+      "pan_replay": 0.060192004
+    },
+    "subprocess_count_by_stage": {
+      "spin": 1,
+      "gcc": 1,
+      "pan_search": 1,
+      "pan_replay": 1
+    },
+    "artifact_persistence_wall_time_s": 0.004566501,
+    "total_wall_time_s": 1.234009534,
+    "timing_note": "Subprocess wall durations are contained within verify_fn time; do not sum them as independent stages"
+  },
+  "started_at_utc": "2026-12-02T08:26:05.110762+00:00",
+  "finished_at_utc": "2026-12-02T08:26:06.344484+00:00",
+  "model_sha256": "a72e0ba7c0f037aa7eda03107850168e4cc256d317b8f67591a1272f468532a2",
+  "kivi_root": "/home/satt/icebka/usfq/thesis/reprod/cegis-cycle-no-cluster/Kivi",
+  "result": "FAIL",
+  "pan_errors": 1,
+  "reason": "Confirmed Kivi counterexample and pan error",
+  "kivi_failure_count": 1,
+  "checked_intents": [
+    "pod_balance_across_node",
+    "pod_always_schedulable"
+  ],
+  "violating_intents_inferred_from_trace": [
+    "pod_always_schedulable"
+  ],
+  "generated_paths": {
+    "pml_dir": "/home/satt/icebka/usfq/thesis/reprod/cegis-cycle-no-cluster/Kivi/temp/beek_c3_b5_20261202T082605110076Z_a1d957e0_i000/3",
+    "result_dir": "/home/satt/icebka/usfq/thesis/reprod/cegis-cycle-no-cluster/Kivi/results/beek_c3_b5_20261202T082605110076Z_a1d957e0_i000"
+  },
+  "raw_trail_note": "Reconstructed Kivi-runner-like text; native verifier output is in counterexample.native.txt and failures.json",
+  "files": {
+    "model": "/home/satt/icebka/usfq/thesis/reprod/cegis-cycle-no-cluster/reproduced-results/round-01/C3_B5/20261202T082605110076Z_a1d957e0/iteration-000/verification/model.json",
+    "stdout": "/home/satt/icebka/usfq/thesis/reprod/cegis-cycle-no-cluster/reproduced-results/round-01/C3_B5/20261202T082605110076Z_a1d957e0/iteration-000/verification/kivi.stdout.txt",
+    "promela": "/home/satt/icebka/usfq/thesis/reprod/cegis-cycle-no-cluster/reproduced-results/round-01/C3_B5/20261202T082605110076Z_a1d957e0/iteration-000/verification/promela",
+    "kivi_results": "/home/satt/icebka/usfq/thesis/reprod/cegis-cycle-no-cluster/reproduced-results/round-01/C3_B5/20261202T082605110076Z_a1d957e0/iteration-000/verification/kivi_results",
+    "spin_generated": "/home/satt/icebka/usfq/thesis/reprod/cegis-cycle-no-cluster/reproduced-results/round-01/C3_B5/20261202T082605110076Z_a1d957e0/iteration-000/verification/spin_generated",
+    "raw_trail": "/home/satt/icebka/usfq/thesis/reprod/cegis-cycle-no-cluster/reproduced-results/round-01/C3_B5/20261202T082605110076Z_a1d957e0/iteration-000/verification/raw-trail.txt",
+    "native_counterexample": "/home/satt/icebka/usfq/thesis/reprod/cegis-cycle-no-cluster/reproduced-results/round-01/C3_B5/20261202T082605110076Z_a1d957e0/iteration-000/verification/counterexample.native.txt"
+  }
+}

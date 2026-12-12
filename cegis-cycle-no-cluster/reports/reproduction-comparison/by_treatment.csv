@@ -1,0 +1,5 @@
+treatment,campaigns,sequence_matches,history_matches,final_matches,cost_matches,historical_minimal,historical_verifications,historical_mean_verifications,historical_mean_wall_s,historical_distinct_sequences,reproduced_minimal,reproduced_verifications,reproduced_mean_verifications,reproduced_mean_wall_s,reproduced_distinct_sequences,delta_verifications
+T00,18,7,7,11,11,6,161,8.944444444444445,11.22789113688889,,8,156,8.666666666666666,10.78558680111111,,-5
+T01,18,18,18,18,18,18,96,5.333333333333333,6.529247607,,18,96,5.333333333333333,6.612304010111111,,0
+T10,18,7,7,13,13,11,51,2.8333333333333335,3.391010291388889,,10,51,2.8333333333333335,3.4231521157777776,,0
+T11,18,18,18,18,18,18,48,2.6666666666666665,3.2010656513333333,,18,48,2.6666666666666665,3.230602448,,0

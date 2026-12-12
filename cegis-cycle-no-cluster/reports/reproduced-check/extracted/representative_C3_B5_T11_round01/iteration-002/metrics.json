@@ -1,0 +1,37 @@
+{
+  "schema": "beek.iteration-metrics.v1",
+  "iteration": 2,
+  "verification_status": "PASS",
+  "timings_s": {
+    "verification_and_artifacts": 1.172571413,
+    "verification_result": 0.004659487,
+    "iteration_total": 1.177731803
+  },
+  "reasoning": {},
+  "search_space": {},
+  "z3": {
+    "check_calls": 0
+  },
+  "subprocess_wall_time_s_by_stage": {
+    "spin": 0.068755134,
+    "gcc": 1.00424849,
+    "pan_search": 0.089596268
+  },
+  "warnings": [],
+  "verification_internal": {
+    "verify_fn_wall_time_s": 1.164984642,
+    "subprocess_wall_time_s_by_stage": {
+      "spin": 0.068755134,
+      "gcc": 1.00424849,
+      "pan_search": 0.089596268
+    },
+    "subprocess_count_by_stage": {
+      "spin": 1,
+      "gcc": 1,
+      "pan_search": 1
+    },
+    "artifact_persistence_wall_time_s": 0.007012167,
+    "total_wall_time_s": 1.17240552,
+    "timing_note": "Subprocess wall durations are contained within verify_fn time; do not sum them as independent stages"
+  }
+}

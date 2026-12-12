@@ -1,0 +1,31 @@
+{
+  "status": "SAT",
+  "candidate": {
+    "hostname_skew": 1,
+    "zone_skew": 5
+  },
+  "verification_status": "NOT_RUN",
+  "metrics": {
+    "build_wall_time_s": 0.001183149,
+    "check_wall_time_s": 0.00067444,
+    "total_wall_time_s": 0.002095267,
+    "check_calls": 1,
+    "variables": 2,
+    "domain_assertions": 2,
+    "learned_assertions": 2,
+    "blocked_assertions": 2,
+    "optimization_objectives": 4,
+    "objective": "min_changes_then_distance",
+    "z3_statistics": {
+      "sat mk var": 2,
+      "sat decisions": 3,
+      "sat units": 1,
+      "solve-eqs-steps": 1,
+      "solve-eqs-elim-vars": 1,
+      "num allocs": 393260428,
+      "rlimit count": 513366,
+      "max memory": 18.09,
+      "memory": 17.79
+    }
+  }
+}

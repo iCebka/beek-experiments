@@ -1,0 +1,116 @@
+{
+  "schema": "beek.iteration-metrics.v1",
+  "iteration": 0,
+  "verification_status": "VIOLATION",
+  "timings_s": {
+    "verification_and_artifacts": 1.234214474,
+    "verification_result": 0.005026845,
+    "counterexample_parsing": 3.8242e-05,
+    "reasoning": 0.000222679,
+    "repair_problem": 4.999e-06,
+    "search_space_count": 8.9549e-05,
+    "synthesis": 0.004378503,
+    "materialization": 0.005637975,
+    "reconstruction_and_validation": 0.008192635,
+    "iteration_total": 1.259454006
+  },
+  "reasoning": {
+    "engine": "vault",
+    "rules_examined": 2,
+    "rules_applicable": 1,
+    "rules_executed": 1,
+    "constraints_generated": 1,
+    "rules": [
+      {
+        "rule_id": "topology_spread_schedulability",
+        "status": "EXECUTED",
+        "reason": null,
+        "applicable": true,
+        "constraints_generated": 1,
+        "wall_time_s": 0.000160763
+      },
+      {
+        "rule_id": "topology_spread_balance",
+        "status": "SKIPPED",
+        "reason": "intent_mismatch",
+        "applicable": false,
+        "constraints_generated": 0,
+        "wall_time_s": 1.262e-06
+      }
+    ],
+    "total_wall_time_s": 0.000217078,
+    "constraints_accepted": 1,
+    "constraints_unique_total": 1
+  },
+  "search_space": {
+    "status": "EXACT",
+    "domain_size": 36,
+    "limit": 100000,
+    "blocked_candidates": 1,
+    "learned_constraints_before": 0,
+    "learned_constraints_after": 1,
+    "remaining_before": 35,
+    "remaining_after": 32,
+    "additional_candidates_eliminated": 3,
+    "remaining_after_blocking_only": 35
+  },
+  "z3": {
+    "check_calls": 1,
+    "status": "SAT",
+    "metrics": {
+      "build_wall_time_s": 0.001033616,
+      "check_wall_time_s": 0.002796666,
+      "total_wall_time_s": 0.004139113,
+      "check_calls": 1,
+      "variables": 2,
+      "domain_assertions": 2,
+      "learned_assertions": 1,
+      "blocked_assertions": 1,
+      "optimization_objectives": 4,
+      "objective": "min_changes_then_distance",
+      "z3_statistics": {
+        "sat mk clause 2ary": 247,
+        "sat mk clause nary": 300,
+        "sat mk var": 122,
+        "sat conflicts": 18,
+        "sat decisions": 38,
+        "sat propagations 2ary": 252,
+        "sat propagations nary": 175,
+        "sat minimized lits": 2,
+        "sat units": 96,
+        "sat backjumps": 5,
+        "maxsat-cores": 1,
+        "num allocs": 381317732,
+        "rlimit count": 512647,
+        "max memory": 18.09,
+        "memory": 18.08,
+        "time": 0.002
+      }
+    }
+  },
+  "subprocess_wall_time_s_by_stage": {
+    "spin": 0.068270731,
+    "gcc": 1.030510518,
+    "pan_search": 0.063090869,
+    "pan_replay": 0.062442307
+  },
+  "warnings": [],
+  "verification_internal": {
+    "verify_fn_wall_time_s": 1.227142439,
+    "subprocess_wall_time_s_by_stage": {
+      "spin": 0.068270731,
+      "gcc": 1.030510518,
+      "pan_search": 0.063090869,
+      "pan_replay": 0.062442307
+    },
+    "subprocess_count_by_stage": {
+      "spin": 1,
+      "gcc": 1,
+      "pan_search": 1,
+      "pan_replay": 1
+    },
+    "artifact_persistence_wall_time_s": 0.006334587,
+    "total_wall_time_s": 1.234089198,
+    "timing_note": "Subprocess wall durations are contained within verify_fn time; do not sum them as independent stages"
+  }
+}

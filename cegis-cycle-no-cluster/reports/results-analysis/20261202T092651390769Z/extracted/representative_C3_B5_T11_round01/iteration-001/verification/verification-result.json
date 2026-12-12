@@ -1,0 +1,153 @@
+{
+  "schema": "beek.verification-result.v2",
+  "created_at_utc": "2026-11-19T08:35:10.994635+00:00",
+  "run": {
+    "id": "beek_c3_b5_20261119T083508454676Z_00fe4b64_i001",
+    "case": "C3_B5",
+    "iteration": 1,
+    "parent_run_id": "beek_c3_b5_20261119T083508454676Z_00fe4b64_i000"
+  },
+  "verification": {
+    "status": "VIOLATION",
+    "checked_intents": [
+      "pod_balance_across_node",
+      "pod_always_schedulable"
+    ],
+    "violated_intents": [
+      "pod_balance_across_node"
+    ],
+    "violated_intents_source": "inferred_from_kivi_trace",
+    "failure_count": 1,
+    "pan_errors": 1,
+    "reason": "Confirmed Kivi counterexample and pan error",
+    "model_sha256": "b119b874b14608a550b1ab2f68aca77aa749fa281b0d0ac0e3b8e202009f2d65"
+  },
+  "inputs": {
+    "cluster": {
+      "source_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/inputs/cluster.yaml",
+      "snapshot_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/input_yamls/cluster.yaml",
+      "sha256": "c2dc4862dbee61abc4940a425e97c5550bd10de636612386b87a561b34a5f544"
+    },
+    "deployment": {
+      "source_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/inputs/deployment.yaml",
+      "snapshot_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/input_yamls/deployment.yaml",
+      "sha256": "0cd9548ce9854f6112e650da011450a4705df5de7f74f98ce45a737787bdd5d0"
+    },
+    "initial_state": {
+      "source_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/inputs/initial_state.yaml",
+      "snapshot_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/input_yamls/initial_state.yaml",
+      "sha256": "26482aeda85386396e5d3b8cbd8f079fa5ea1b42c5a061c6a7a472b5ee42e3ed"
+    },
+    "hpa": {
+      "source_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/inputs/hpa.yaml",
+      "snapshot_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/input_yamls/hpa.yaml",
+      "sha256": "7c1a614da143a70b060809484f8c616530b7e00c063ae870267d03eb227908c4"
+    },
+    "intents": {
+      "source_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/inputs/intents.yaml",
+      "snapshot_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/input_yamls/intents.yaml",
+      "sha256": "3c27aa1698799a575b363730ff13d4d8ebf9420e514ba333d5cdd37322ca6ac5"
+    },
+    "events": {
+      "source_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/inputs/events.yaml",
+      "snapshot_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/input_yamls/events.yaml",
+      "sha256": "48b5192963ddb32f912a0b618be962370fb966b2ac7671acbcb94d67de334a87"
+    }
+  },
+  "repair_parameters": {
+    "hostname_skew": {
+      "original": 1,
+      "current": 2,
+      "domain": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "binding": {
+        "input": "deployment",
+        "resource": {
+          "kind": "Deployment",
+          "name": "h1-app"
+        },
+        "collection": "spec.template.spec.topologySpreadConstraints",
+        "match": {
+          "topologyKey": "node"
+        },
+        "field": "maxSkew"
+      },
+      "model_binding": {
+        "collection": "setup.podTemplates[0].topoSpreadConstraints",
+        "match": {
+          "topologyKey": "hostname"
+        },
+        "field": "maxSkew"
+      }
+    },
+    "zone_skew": {
+      "original": 1,
+      "current": 1,
+      "domain": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "binding": {
+        "input": "deployment",
+        "resource": {
+          "kind": "Deployment",
+          "name": "h1-app"
+        },
+        "collection": "spec.template.spec.topologySpreadConstraints",
+        "match": {
+          "topologyKey": "zone"
+        },
+        "field": "maxSkew"
+      },
+      "model_binding": {
+        "collection": "setup.podTemplates[0].topoSpreadConstraints",
+        "match": {
+          "topologyKey": "zone"
+        },
+        "field": "maxSkew"
+      }
+    }
+  },
+  "repair_spec": {
+    "schema": "beek.repair-spec.v1",
+    "objective": "min_changes_then_distance",
+    "source_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/inputs/repair_spec.yaml",
+    "snapshot_path": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/input_yamls/repair_spec.yaml",
+    "sha256": "deee77145f8b0a21bbfac44c78b6db5b3b7f35ccc4cecb7bccf6252e732e2b31"
+  },
+  "materialization": {
+    "kind": "copy_and_patch_yaml_bindings",
+    "source_snapshots": {
+      "cluster": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/input_yamls/cluster.yaml",
+      "deployment": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/input_yamls/deployment.yaml",
+      "initial_state": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/input_yamls/initial_state.yaml",
+      "hpa": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/input_yamls/hpa.yaml",
+      "intents": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/input_yamls/intents.yaml",
+      "events": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/input_yamls/events.yaml"
+    },
+    "allowed_parameters": [
+      "hostname_skew",
+      "zone_skew"
+    ]
+  },
+  "artifacts": {
+    "model": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/model.json",
+    "stdout": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/kivi.stdout.txt",
+    "promela": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/promela",
+    "kivi_results": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/kivi_results",
+    "spin_generated": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/spin_generated",
+    "raw_trail": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/raw-trail.txt",
+    "native_counterexample": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/counterexample.native.txt",
+    "metadata": "/home/satt/icebka/usfq/thesis/code/beek-v010/beek_runs/campaigns-final/C3_B5/20261119T083508454676Z_00fe4b64/iteration-001/verification/verification.json"
+  }
+}

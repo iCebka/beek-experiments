@@ -1,0 +1,11 @@
+# Environmental events admitted by the formal verification model.
+# These are possible behaviors, not predictions of future events.
+events:
+  - id: workload_cpu_boost
+    type: eventCpuChange
+    enabled: true
+    target:
+      kind: Deployment
+      name: h1-app
+    trigger:
+      after_stable: true

@@ -1,0 +1,5 @@
+contrast,left,right,pairs,historical_mean_saved,historical_positive,historical_zero,historical_negative,reproduced_mean_saved,reproduced_positive,reproduced_zero,reproduced_negative
+Rules without optimization,T00,T10,24,5.583333333333333,17,5,2,5.583333333333333,17,5,2
+Rules with optimization,T01,T11,24,2.6666666666666665,16,8,0,2.6666666666666665,16,8,0
+Optimization without rules,T00,T01,24,3.0833333333333335,9,9,6,3.0833333333333335,9,9,6
+Optimization with rules,T10,T11,24,0.16666666666666666,4,20,0,0.16666666666666666,4,20,0

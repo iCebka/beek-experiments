@@ -1,0 +1,24 @@
+{
+  "runs": "/home/satt/icebka/usfq/thesis/new-reprod/cegis-cycle-no-cluster/reproduced-results",
+  "formal": "/home/satt/icebka/usfq/thesis/new-reprod/formal-exhaustive-verifications/yaml-input/results",
+  "inputs": "/home/satt/icebka/usfq/thesis/new-reprod/cegis-cycle-no-cluster/beek_c3_family",
+  "rounds": [
+    "round-01",
+    "round-02",
+    "round-03",
+    "round-04"
+  ],
+  "pending_rounds": [],
+  "expected_campaigns": 96,
+  "stages": {
+    "artifact_audit": {
+      "exit_code": 0
+    },
+    "extraction": {
+      "exit_code": 0
+    },
+    "derived_audit": {
+      "exit_code": 0
+    }
+  }
+}

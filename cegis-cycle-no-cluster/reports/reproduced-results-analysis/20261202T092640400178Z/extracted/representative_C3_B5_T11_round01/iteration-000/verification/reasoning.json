@@ -1,0 +1,28 @@
+{
+  "engine": "vault",
+  "rules_examined": 2,
+  "rules_applicable": 1,
+  "rules_executed": 1,
+  "constraints_generated": 1,
+  "rules": [
+    {
+      "rule_id": "topology_spread_schedulability",
+      "status": "EXECUTED",
+      "reason": null,
+      "applicable": true,
+      "constraints_generated": 1,
+      "wall_time_s": 0.000236255
+    },
+    {
+      "rule_id": "topology_spread_balance",
+      "status": "SKIPPED",
+      "reason": "intent_mismatch",
+      "applicable": false,
+      "constraints_generated": 0,
+      "wall_time_s": 1.372e-06
+    }
+  ],
+  "total_wall_time_s": 0.000341213,
+  "constraints_accepted": 1,
+  "constraints_unique_total": 1
+}

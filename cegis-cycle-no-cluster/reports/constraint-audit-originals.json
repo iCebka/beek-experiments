@@ -1,0 +1,8 @@
+{
+  "campaigns": 240,
+  "synthesis_steps": 910,
+  "constraints_accepted": 207,
+  "optimized_repairs_checked": 120,
+  "excluded_valid_assignments": 0,
+  "errors": []
+}
