@@ -119,4 +119,59 @@ Kivi verified the repaired configurations from the declared initial state. The i
 
 Each experiment has its own README with the environment requirements, inputs, execution commands, output locations and instructions for inspecting or comparing results. Follow the directories in the order listed above to reconstruct the full evaluation, or follow the README of an individual experiment to reproduce that stage independently, using its stated dependencies and reference artifacts.
 
-The historical results are the reference for comparison with new executions. Keep new outputs separate from the original experimental records. Where large raw artifacts are distributed separately, consult the corresponding experiment README for their expected locations and analysis requirements.
+The historical results are the reference for comparison with new executions. Keep new outputs separate from the original experimental records. The raw historical results and selected reference reproductions
+are distributed through [GitHub Releases](https://github.com/iCebka/beek-experiments/releases/tag/v1.0.0).
+
+### Downloading experimental artifacts
+
+Clone the repository:
+
+```bash
+git clone https://github.com/iCebka/beek-experiments.git
+cd beek-experiments
+```
+
+To restore all distributed experimental artifacts:
+
+```bash
+./scripts/download_artifacts.sh
+```
+
+Alternatively, download only the artifacts required for a particular
+experiment:
+
+| Experiment | Command |
+| --- | --- |
+| Both exhaustive formal experiments | `./scripts/download_artifacts.sh formal-exhaustive-verifications` |
+| Exhaustive Kind correspondence | `./scripts/download_artifacts.sh kind-exhaustive-correspond` |
+| CEGIS without a running cluster | `./scripts/download_artifacts.sh cegis-cycle-no-cluster` |
+| Direct rolling update | `./scripts/download_artifacts.sh cegis-cycle-running-cluster/pure-rolling` |
+| Revision-scoped rolling update | `./scripts/download_artifacts.sh cegis-cycle-running-cluster/rolling-with-revision` |
+
+The installer uses `artifacts-manifest.tsv` to restore each archive to
+its corresponding directory and verifies its SHA-256 checksum against
+`SHA256SUMS`. Downloaded archives are cached under `.release-assets/`.
+
+The complete release contains approximately 2.9 GiB of compressed
+artifacts. Allow at least 45 GiB of available disk space for the
+downloaded archives and extracted results.
+
+The repository includes source code, input configurations, experiment
+notebooks, reference binaries and derived analysis reports. The raw
+archives are not required to inspect the retained reports or start
+new experiments. Some analysis scripts require the exhaustive formal
+reference artifacts; consult the corresponding experiment README.
+
+Restore reference artifacts before generating new results in their
+destination directories. The installer does not overwrite existing
+output directories.
+
+### Artifact distribution files
+
+| File | Purpose |
+| --- | --- |
+| `scripts/download_artifacts.sh` | Download, verify and restore experimental artifacts. |
+| `artifacts-manifest.tsv` | Archive-to-directory mapping. |
+| `artifacts-base-url.txt` | Release download URL. |
+| `SHA256SUMS` | Checksums of the distributed archives. |
+
