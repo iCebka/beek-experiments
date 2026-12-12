@@ -36,3 +36,7 @@ __pycache__/
 
 # Notebook checkpoints
 .ipynb_checkpoints/
+
+# Online CEGIS: direct rolling update
+/cegis-cycle-running-cluster/pure-rolling/results/
+/cegis-cycle-running-cluster/pure-rolling/reproduced-results/

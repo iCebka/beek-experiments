@@ -1,0 +1,102 @@
+{
+  "mode": "pure-rolling",
+  "runs": 10,
+  "discovered_completed": 10,
+  "pending": [],
+  "formal_iterations": 24,
+  "formal_matches": 24,
+  "verdicts": {
+    "SCHEDULABILITY_RECOVERED_BALANCE_NOT_CONFIRMED": 3,
+    "RECOVERED": 7
+  },
+  "checks": {
+    "passed": 858
+  },
+  "errors": 0,
+  "notes": 1,
+  "formal_reference_sha256": "be203930f0ab5f1c158b1fd7eb1192205f87315d3878af0c1861fb733e5fec94",
+  "by_case": [
+    {
+      "case": "C3",
+      "runs": 5,
+      "formal_pass": 5,
+      "formal_calls": 10,
+      "recorded_sched_recovery": 5,
+      "recorded_balance_recovery": null,
+      "mean_formal_s": 2.5367713642000003,
+      "mean_patch_to_summary_s": 38.9822002,
+      "final_skews": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "case": "C3_B2",
+      "runs": 1,
+      "formal_pass": 1,
+      "formal_calls": 2,
+      "recorded_sched_recovery": 1,
+      "recorded_balance_recovery": 0,
+      "mean_formal_s": 2.729870312,
+      "mean_patch_to_summary_s": 429.100339,
+      "final_skews": [
+        2
+      ]
+    },
+    {
+      "case": "C3_B3",
+      "runs": 1,
+      "formal_pass": 1,
+      "formal_calls": 3,
+      "recorded_sched_recovery": 1,
+      "recorded_balance_recovery": 0,
+      "mean_formal_s": 6.868654954,
+      "mean_patch_to_summary_s": 432.22839,
+      "final_skews": [
+        2
+      ]
+    },
+    {
+      "case": "C3_B4",
+      "runs": 1,
+      "formal_pass": 1,
+      "formal_calls": 3,
+      "recorded_sched_recovery": 1,
+      "recorded_balance_recovery": 1,
+      "mean_formal_s": 7.331261689,
+      "mean_patch_to_summary_s": 40.405071,
+      "final_skews": [
+        0
+      ]
+    },
+    {
+      "case": "C3_B5",
+      "runs": 1,
+      "formal_pass": 1,
+      "formal_calls": 3,
+      "recorded_sched_recovery": 1,
+      "recorded_balance_recovery": 1,
+      "mean_formal_s": 7.320344151,
+      "mean_patch_to_summary_s": 42.383436,
+      "final_skews": [
+        0
+      ]
+    },
+    {
+      "case": "C3_B6",
+      "runs": 1,
+      "formal_pass": 1,
+      "formal_calls": 3,
+      "recorded_sched_recovery": 1,
+      "recorded_balance_recovery": 0,
+      "mean_formal_s": 7.210555285,
+      "mean_patch_to_summary_s": 433.401209,
+      "final_skews": [
+        2
+      ]
+    }
+  ]
+}

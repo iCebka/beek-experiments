@@ -1,0 +1,175 @@
+{
+  "historical": "reports/originals-check",
+  "reproduced": "reports/reproduced-check",
+  "same_formal_reference_file": true,
+  "historical_runs": 10,
+  "reproduced_runs": 2,
+  "pending": [],
+  "coverage": {
+    "C3": {
+      "historical": 5,
+      "reproduced": 1
+    },
+    "C3_B2": {
+      "historical": 1,
+      "reproduced": 0
+    },
+    "C3_B3": {
+      "historical": 1,
+      "reproduced": 1
+    },
+    "C3_B4": {
+      "historical": 1,
+      "reproduced": 0
+    },
+    "C3_B5": {
+      "historical": 1,
+      "reproduced": 0
+    },
+    "C3_B6": {
+      "historical": 1,
+      "reproduced": 0
+    }
+  },
+  "statuses": {
+    "MATCH": 2
+  },
+  "comparisons": [
+    {
+      "case": "C3_B3",
+      "run_id": "20261208T041649645313Z-7681e1",
+      "historical_run_ids": [
+        "20261120T005819786246Z-b81082"
+      ],
+      "formal_pass": true,
+      "candidate": [
+        1,
+        3
+      ],
+      "candidate_matches": true,
+      "formal_sequence_matches": true,
+      "formal_calls": 3,
+      "historical_formal_calls": [
+        3
+      ],
+      "verdict": "SCHEDULABILITY_RECOVERED_BALANCE_NOT_CONFIRMED",
+      "historical_verdicts": [
+        "SCHEDULABILITY_RECOVERED_BALANCE_NOT_CONFIRMED"
+      ],
+      "operational_outcome_matches": true,
+      "final_counts": {
+        "kind-worker": 2,
+        "kind-worker2": 3,
+        "kind-worker3": 4
+      },
+      "historical_final_counts": [
+        {
+          "kind-worker": 2,
+          "kind-worker2": 3,
+          "kind-worker3": 4
+        }
+      ],
+      "placement_matches": true,
+      "final_skew": 2,
+      "historical_final_skews": [
+        2
+      ],
+      "formal_time_s": 3.718291729,
+      "formal_time_s_historical_range": [
+        6.868654954,
+        6.868654954
+      ],
+      "patch_to_rollout_s": 10.688594,
+      "patch_to_rollout_s_historical_range": [
+        4.830895,
+        4.830895
+      ],
+      "patch_to_summary_s": 435.42957,
+      "patch_to_summary_s_historical_range": [
+        432.22839,
+        432.22839
+      ],
+      "status": "MATCH"
+    },
+    {
+      "case": "C3",
+      "run_id": "20261208T041020080617Z-9ccf51",
+      "historical_run_ids": [
+        "20261119T141045782049Z-8b61ee",
+        "20261119T150624744514Z-22299b",
+        "20261119T150950857420Z-d26e91",
+        "20261119T151543841953Z-670e6d",
+        "20261119T151850825460Z-913587"
+      ],
+      "formal_pass": true,
+      "candidate": [
+        1,
+        2
+      ],
+      "candidate_matches": true,
+      "formal_sequence_matches": true,
+      "formal_calls": 2,
+      "historical_formal_calls": [
+        2
+      ],
+      "verdict": "RECOVERED",
+      "historical_verdicts": [
+        "RECOVERED"
+      ],
+      "operational_outcome_matches": true,
+      "final_counts": {
+        "kind-worker": 2,
+        "kind-worker2": 1,
+        "kind-worker3": 3
+      },
+      "historical_final_counts": [
+        {
+          "kind-worker": 2,
+          "kind-worker2": 1,
+          "kind-worker3": 3
+        },
+        {
+          "kind-worker": 2,
+          "kind-worker2": 1,
+          "kind-worker3": 3
+        },
+        {
+          "kind-worker": 2,
+          "kind-worker2": 1,
+          "kind-worker3": 3
+        },
+        {
+          "kind-worker": 2,
+          "kind-worker2": 1,
+          "kind-worker3": 3
+        },
+        {
+          "kind-worker": 2,
+          "kind-worker2": 1,
+          "kind-worker3": 3
+        }
+      ],
+      "placement_matches": true,
+      "final_skew": 2,
+      "historical_final_skews": [
+        2
+      ],
+      "formal_time_s": 2.276525094,
+      "formal_time_s_historical_range": [
+        2.505352659,
+        2.605308496
+      ],
+      "patch_to_rollout_s": 6.637113,
+      "patch_to_rollout_s_historical_range": [
+        2.336078,
+        10.557414
+      ],
+      "patch_to_summary_s": 38.158178,
+      "patch_to_summary_s_historical_range": [
+        34.614502,
+        41.965462
+      ],
+      "status": "MATCH"
+    }
+  ]
+}

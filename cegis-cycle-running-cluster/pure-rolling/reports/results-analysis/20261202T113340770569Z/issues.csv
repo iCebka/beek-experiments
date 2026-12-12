@@ -1,0 +1,2 @@
+run_id,severity,issue
+20261119T150950857420Z-d26e91,NOTE,recorder does not independently span 30 s of consecutive successful samples; separate notebook polling not archived
