@@ -1,0 +1,115 @@
+{
+  "historical": "reports/results-analysis/20261202T113347633448Z",
+  "reproduced": "reports/reproduced-check",
+  "same_formal_reference_file": true,
+  "historical_runs": 25,
+  "reproduced_runs": 1,
+  "pending": [],
+  "coverage": {
+    "C3_B2": {
+      "historical": 5,
+      "reproduced": 0
+    },
+    "C3_B3": {
+      "historical": 5,
+      "reproduced": 1
+    },
+    "C3_B4": {
+      "historical": 5,
+      "reproduced": 0
+    },
+    "C3_B5": {
+      "historical": 5,
+      "reproduced": 0
+    },
+    "C3_B6": {
+      "historical": 5,
+      "reproduced": 0
+    }
+  },
+  "statuses": {
+    "MATCH": 1
+  },
+  "comparisons": [
+    {
+      "case": "C3_B3",
+      "run_id": "20261208T050210692832Z-1ab178",
+      "historical_run_ids": [
+        "20261119T232011148756Z-5f0bf0",
+        "20261120T001715124541Z-037720",
+        "20261120T002042701683Z-b04c88",
+        "20261120T002456894844Z-1273bd",
+        "20261120T002819783400Z-e9eaa7"
+      ],
+      "formal_pass": true,
+      "candidate": [
+        1,
+        3
+      ],
+      "candidate_matches": true,
+      "formal_sequence_matches": true,
+      "formal_calls": 3,
+      "historical_formal_calls": [
+        3
+      ],
+      "verdict": "RECOVERED",
+      "historical_verdicts": [
+        "RECOVERED"
+      ],
+      "operational_outcome_matches": true,
+      "final_counts": {
+        "kind-worker": 3,
+        "kind-worker2": 3,
+        "kind-worker3": 3
+      },
+      "historical_final_counts": [
+        {
+          "kind-worker": 3,
+          "kind-worker2": 3,
+          "kind-worker3": 3
+        },
+        {
+          "kind-worker": 3,
+          "kind-worker2": 3,
+          "kind-worker3": 3
+        },
+        {
+          "kind-worker": 3,
+          "kind-worker2": 3,
+          "kind-worker3": 3
+        },
+        {
+          "kind-worker": 3,
+          "kind-worker2": 3,
+          "kind-worker3": 3
+        },
+        {
+          "kind-worker": 3,
+          "kind-worker2": 3,
+          "kind-worker3": 3
+        }
+      ],
+      "placement_matches": true,
+      "final_skew": 0,
+      "historical_final_skews": [
+        0
+      ],
+      "formal_time_s": 3.798319327,
+      "formal_time_s_historical_range": [
+        7.311993669,
+        7.701913741
+      ],
+      "patch_to_rollout_s": 3.112432,
+      "patch_to_rollout_s_historical_range": [
+        2.712039,
+        4.235557
+      ],
+      "patch_to_summary_s": 40.319236,
+      "patch_to_summary_s_historical_range": [
+        42.006547,
+        48.403026
+      ],
+      "status": "MATCH"
+    }
+  ]
+}

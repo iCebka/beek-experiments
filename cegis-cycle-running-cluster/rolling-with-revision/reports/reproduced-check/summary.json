@@ -1,0 +1,32 @@
+{
+  "mode": "rolling-with-revision",
+  "runs": 1,
+  "discovered_completed": 1,
+  "pending": [],
+  "formal_iterations": 3,
+  "formal_matches": 3,
+  "verdicts": {
+    "RECOVERED": 1
+  },
+  "checks": {
+    "passed": 74
+  },
+  "errors": 0,
+  "notes": 0,
+  "formal_reference_sha256": "be203930f0ab5f1c158b1fd7eb1192205f87315d3878af0c1861fb733e5fec94",
+  "by_case": [
+    {
+      "case": "C3_B3",
+      "runs": 1,
+      "formal_pass": 1,
+      "formal_calls": 3,
+      "recorded_sched_recovery": 1,
+      "recorded_balance_recovery": 1,
+      "mean_formal_s": 3.798319327,
+      "mean_patch_to_summary_s": 40.319236,
+      "final_skews": [
+        0
+      ]
+    }
+  ]
+}

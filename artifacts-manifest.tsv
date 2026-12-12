@@ -12,3 +12,5 @@ cegis-cycle-no-cluster	cegis-no-cluster-results.tar.gz	cegis-cycle-no-cluster	re
 cegis-cycle-no-cluster	cegis-no-cluster-reproductions.tar.gz	cegis-cycle-no-cluster	reproduced-results
 cegis-cycle-running-cluster/pure-rolling	cegis-pure-rolling-results.tar.gz	cegis-cycle-running-cluster/pure-rolling	results
 cegis-cycle-running-cluster/pure-rolling	cegis-pure-rolling-reproductions.tar.gz	cegis-cycle-running-cluster/pure-rolling	reproduced-results
+cegis-cycle-running-cluster/rolling-with-revision	cegis-rolling-with-revision-results.tar.gz	cegis-cycle-running-cluster/rolling-with-revision	results
+cegis-cycle-running-cluster/rolling-with-revision	cegis-rolling-with-revision-reproductions.tar.gz	cegis-cycle-running-cluster/rolling-with-revision	reproduced-results

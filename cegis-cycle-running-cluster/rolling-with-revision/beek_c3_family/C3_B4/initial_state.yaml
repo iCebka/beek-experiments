@@ -1,0 +1,20 @@
+nodes:
+- name: kind-worker
+  zone: A
+  running_pods: 4
+- name: kind-worker2
+  zone: A
+  running_pods: 3
+- name: kind-worker3
+  zone: B
+  running_pods: 4
+zone_encoding:
+  A: 1
+  B: 2
+abstraction:
+  node_cpu: 64
+  node_memory: 64
+  running_pod_cpu: 8
+  running_pod_memory: 8
+  pod_cpu_requested: 8
+  pod_memory_requested: 8

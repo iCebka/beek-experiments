@@ -1,0 +1,69 @@
+# Standalone C3 smoke test. Requires three kind workers labeled:
+# kind-worker:  zone=A node=1
+# kind-worker2: zone=A node=2
+# kind-worker3: zone=B node=3
+# Do not use kubectl scale: only the HPA should request pod 6.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: h1-app
+spec:
+  replicas: 5
+  selector:
+    matchLabels:
+      run: h1-app
+  template:
+    metadata:
+      labels:
+        run: h1-app
+    spec:
+      containers:
+        - name: h1-app
+          image: beek-cpu-workload:0.1.0
+          imagePullPolicy: IfNotPresent
+          resources:
+            requests:
+              cpu: 100m
+            limits:
+              cpu: 500m
+          env:
+            - name: NORMAL_CPU_MILLICORES
+              value: "97"
+            - name: BOOST_CPU_MILLICORES
+              value: "125"
+            - name: PERIOD_SECONDS
+              value: "1.0"
+            - name: REPORT_EVERY_SECONDS
+              value: "10"
+      topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: node
+          whenUnsatisfiable: DoNotSchedule
+          labelSelector:
+            matchLabels:
+              run: h1-app
+        - maxSkew: 1
+          topologyKey: zone
+          whenUnsatisfiable: DoNotSchedule
+          labelSelector:
+            matchLabels:
+              run: h1-app
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: h1-app
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: h1-app
+  minReplicas: 5
+  maxReplicas: 6
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 91

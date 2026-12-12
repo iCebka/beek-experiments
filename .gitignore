@@ -40,3 +40,7 @@ __pycache__/
 # Online CEGIS: direct rolling update
 /cegis-cycle-running-cluster/pure-rolling/results/
 /cegis-cycle-running-cluster/pure-rolling/reproduced-results/
+
+# Online CEGIS: revision-scoped rolling update
+/cegis-cycle-running-cluster/rolling-with-revision/results/
+/cegis-cycle-running-cluster/rolling-with-revision/reproduced-results/

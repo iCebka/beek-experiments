@@ -1,0 +1,9 @@
+run_id,case,utc,seconds_after_patch,schedulability,balance,node_counts
+20261208T050210692832Z-1ab178,C3_B3,2026-12-08T05:04:26.801095+00:00,1.062764,False,,"{""kind-worker"": 4, ""kind-worker2"": 4, ""kind-worker3"": 4}"
+20261208T050210692832Z-1ab178,C3_B3,2026-12-08T05:04:32.036306+00:00,6.297975,True,True,"{""kind-worker"": 3, ""kind-worker2"": 3, ""kind-worker3"": 3}"
+20261208T050210692832Z-1ab178,C3_B3,2026-12-08T05:04:37.269827+00:00,11.531496,True,True,"{""kind-worker"": 3, ""kind-worker2"": 3, ""kind-worker3"": 3}"
+20261208T050210692832Z-1ab178,C3_B3,2026-12-08T05:04:42.515870+00:00,16.777539,True,True,"{""kind-worker"": 3, ""kind-worker2"": 3, ""kind-worker3"": 3}"
+20261208T050210692832Z-1ab178,C3_B3,2026-12-08T05:04:47.763051+00:00,22.02472,True,True,"{""kind-worker"": 3, ""kind-worker2"": 3, ""kind-worker3"": 3}"
+20261208T050210692832Z-1ab178,C3_B3,2026-12-08T05:04:52.992757+00:00,27.254426,True,True,"{""kind-worker"": 3, ""kind-worker2"": 3, ""kind-worker3"": 3}"
+20261208T050210692832Z-1ab178,C3_B3,2026-12-08T05:04:58.223461+00:00,32.48513,True,True,"{""kind-worker"": 3, ""kind-worker2"": 3, ""kind-worker3"": 3}"
+20261208T050210692832Z-1ab178,C3_B3,2026-12-08T05:05:03.448040+00:00,37.709709,True,True,"{""kind-worker"": 3, ""kind-worker2"": 3, ""kind-worker3"": 3}"

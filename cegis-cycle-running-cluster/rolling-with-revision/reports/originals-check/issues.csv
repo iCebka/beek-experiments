@@ -1,0 +1,5 @@
+run_id,severity,issue
+20261120T002456894844Z-1273bd,NOTE,recorder does not independently span 30 s of consecutive successful samples; separate notebook polling not archived
+20261120T002456894844Z-1273bd,NOTE,recorder does not independently span 30 s of consecutive balanced successful samples
+20261119T232438202910Z-2e6a72,NOTE,recorder does not independently span 30 s of consecutive successful samples; separate notebook polling not archived
+20261119T232438202910Z-2e6a72,NOTE,recorder does not independently span 30 s of consecutive balanced successful samples

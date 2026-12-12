@@ -1,0 +1,104 @@
+{
+  "mode": "rolling-with-revision",
+  "runs": 25,
+  "discovered_completed": 25,
+  "pending": [],
+  "formal_iterations": 70,
+  "formal_matches": 70,
+  "verdicts": {
+    "RECOVERED": 25
+  },
+  "checks": {
+    "passed": 1709
+  },
+  "errors": 0,
+  "notes": 4,
+  "formal_reference_sha256": "be203930f0ab5f1c158b1fd7eb1192205f87315d3878af0c1861fb733e5fec94",
+  "by_case": [
+    {
+      "case": "C3_B2",
+      "runs": 5,
+      "formal_pass": 5,
+      "formal_calls": 10,
+      "recorded_sched_recovery": 5,
+      "recorded_balance_recovery": 5,
+      "mean_formal_s": 5.829912432,
+      "mean_patch_to_summary_s": 45.6756636,
+      "final_skews": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "C3_B3",
+      "runs": 5,
+      "formal_pass": 5,
+      "formal_calls": 15,
+      "recorded_sched_recovery": 5,
+      "recorded_balance_recovery": 5,
+      "mean_formal_s": 7.5372111032,
+      "mean_patch_to_summary_s": 45.6707232,
+      "final_skews": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "C3_B4",
+      "runs": 5,
+      "formal_pass": 5,
+      "formal_calls": 15,
+      "recorded_sched_recovery": 5,
+      "recorded_balance_recovery": 5,
+      "mean_formal_s": 7.3159230128,
+      "mean_patch_to_summary_s": 45.7625282,
+      "final_skews": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "C3_B5",
+      "runs": 5,
+      "formal_pass": 5,
+      "formal_calls": 15,
+      "recorded_sched_recovery": 5,
+      "recorded_balance_recovery": 5,
+      "mean_formal_s": 7.536153308,
+      "mean_patch_to_summary_s": 46.6021486,
+      "final_skews": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "C3_B6",
+      "runs": 5,
+      "formal_pass": 5,
+      "formal_calls": 15,
+      "recorded_sched_recovery": 5,
+      "recorded_balance_recovery": 5,
+      "mean_formal_s": 7.430523309200001,
+      "mean_patch_to_summary_s": 49.8906416,
+      "final_skews": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}
